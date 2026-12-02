@@ -1,0 +1,62 @@
+# Agent Guide
+
+## Project
+
+`MagwoodProject` is a capstone herd-management application and demo for Magwood Farm in Coffee County, Alabama.
+
+- **Frontend (`codex/field-records-prototype`, also available on `main`):** Dependency-free, phone-first static HTML/CSS/JavaScript in `prototype/`. It has five views: Overview, Herd, Calendar, Grazing, and Operations. It uses illustrative sample records, makes no network requests, and keeps interactions in browser memory; changes do not persist after reloading.
+- **Backend (`php-backend` branch):** Separate Laravel API prototype. It is not production-ready and must not be exposed publicly or used with client data until its production database, authentication, and deployment requirements are completed.
+
+## Repository map
+
+- `prototype/index.html` — UI shell, sample-data banner, quick-record and animal-record dialogs.
+- `prototype/app.js` — client-side view rendering, sample herd/event state, and dialog handlers.
+- `prototype/domain.mjs` — domain helpers for animal search, demo event creation, and local date formatting.
+- `prototype/styles.css` — responsive desktop and mobile layouts.
+- `test/domain.test.mjs` — Node built-in test-runner coverage for frontend domain behavior.
+- `docs/PROJECT_START.md` — product direction, team work split, and implementation order.
+- `docs/DATA_STAGING_PLAN.md` — handling and review plan for client source records.
+- `docs/CLIENT_DISCOVERY_AND_DEPLOYMENT.md` — client discovery questions, IONOS checklist, and production readiness gates.
+- `presentations/` — project presentation artifacts.
+- `deployment/ionos-demo/` — prepared static upload bundle for the separate `/demo/` path; this does not include the landing page.
+- On `php-backend`, `backend/` contains the Laravel API and `scripts/` contains backend helpers. Read `backend/README.md` before changing or deploying it.
+
+## Branch roles and Git safety
+
+Branches are distinct; inspect `git status --short --branch` before editing:
+
+- `main` — shared default branch.
+- `codex/field-records-prototype` — frontend prototype and project documentation work.
+- `php-backend` — separate Laravel API prototype.
+
+Do not merge, publish, or deploy a branch unless the user explicitly asks. Preserve unrelated user changes and do not stage generated or sensitive files.
+
+## Setup and commands
+
+Frontend requires Python 3 and Node.js:
+
+```sh
+npm start   # serves prototype/ at http://localhost:4173
+npm test    # runs node --test
+```
+
+For static hosting, upload the contents of `deployment/ionos-demo/` into a separate web directory such as `/demo/`. Do not overwrite the existing landing page. The landing-page source is not in this repository; its Explore demo link must be updated separately to `/demo/` by someone with access to that source.
+
+Backend commands are branch-specific. On `php-backend`, follow `backend/README.md` for setup, serving, testing, linting, and deployment requirements.
+
+## Product and data safety
+
+- Treat all prototype records as illustrative, not client-verified; never use them for ranch decisions.
+- Preserve raw source data and provenance when staging imports. Flag duplicate/reused tags, uncertain identities, conflicting values, and approximate dates for human review. Never silently merge records or invent facts.
+- Use immutable internal animal IDs. Visible tags can change or be reused.
+- Do not encode treatment, feeding, breeding, or culling recommendations until the client confirms the underlying rules and source.
+- The backend's JSON file repository is demo-only. Its README requires a production database adapter/migrations and authentication before production use. CORS is not authentication. Do not expose unauthenticated endpoints or store client records in the demo store.
+- Keep credentials, `.env`, database dumps, private client records, logs, and generated dependencies out of Git and public web roots. Never repeat or commit secrets provided in chat or screenshots.
+
+## Change and verification workflow
+
+- Read relevant code and project notes before editing; follow established patterns and keep changes focused.
+- Keep frontend/backend field names and event types aligned during integration. Provide loading, empty, validation, and network-error states.
+- Add or update tests for logic changes. Run relevant checks when the user requests testing or verification, and report what was run.
+- Review `git diff` and `git status` before finishing. Do not discard existing changes or include unrelated artifacts.
+- For hosting work, preserve the landing page, publish the static demo to an isolated directory, and verify its URL and entry link. Keep the PHP API private until production storage, authentication, and deployment configuration are ready.
