@@ -45,7 +45,7 @@ Use the Laravel/PHP branch as the provisional backend direction; do not keep bui
 
 ### 2. App name and earlier tab proposal
 
-Use “Herd management” as a temporary label; do not invent a brand. Ask the client or team to locate the referenced eight-tab proposal. For the demo, group navigation into five destinations: Overview, Herd, Calendar, Grazing, and Operations. Put vaccines, breeding, feedlot, butcher, and finance inside the relevant destination instead of making eight equally prominent tabs.
+Use “Herd management” as a temporary label; do not invent a brand. The supplied `Magwood HerdCycle Pro Herd Management.docx` is a concept proposal, not a confirmed final information architecture. It describes dashboard, animal records, roster, quick add, voice, breeding/calendar, health, grazing/seasonal inputs, feedlot, butcher/sales, reports, AI, and help. The December 4 call showed the team’s five-view prototype; the client pointed to the supplied proposal and dashboard as UI references but did not approve a final tab list. Current six destinations—Overview, Herd, Health, Calendar, Grazing, Operations—are a practical grouped proposal for the next demo. Keep feedlot, butcher/sales, seasonal inputs, reports, and help as sections in Operations or the relevant workspace until the client confirms which deserve top-level tabs.
 
 Treat “App Store app” as a future packaging idea. Start with a responsive web prototype; if the production hosting and field testing support it, make that web app installable as a PWA before considering native iPhone/Android store releases.
 
@@ -71,7 +71,7 @@ Start with actual feed logs: date, animal/group, number of buckets, bucket weigh
 
 ### 8. Current herd and tag history
 
-Use the November 8 roster and December 4 consolidated tracker as reconciliation inputs, not active truth. The consolidated workbook contains historical/provisional animals and 59 review flags; do not bulk-import all records. Stage source rows, preserve original notes and source sheet/row, and ask a person to resolve uncertain matches. Give each animal an internal immutable ID; tags are dated aliases that can change or be reused. Keep #1347 historical because the source says the herd bull died; do not assume the replacement bull’s identity.
+The user reports client review is complete for the two vaccination workbooks and tag inventory. The demo now includes the consolidated tracker’s `Health` and `Tag History` sheets (336 health rows and 26 tag-history rows) with source references. This approval applies to those reviewed sheets, not automatically to the consolidated workbook’s full herd, birth, finance, or feed-out data. The tracker has historical/provisional animals and 59 review flags; keep those broader areas staged until the client confirms them. Preserve original notes and sheet/row. Give each animal an immutable ID; tags are dated aliases. Keep #1347 historical and do not infer the replacement bull’s identity.
 
 ### 9. Users, roles, and devices
 
@@ -85,7 +85,7 @@ The client has requested a local weather view and roughly four-to-five-day outlo
 
 ## Questions to take back to the client
 
-- Ask the client to show their current source of truth (including the actual workbook/database and how it is updated), and agree which records can be used for a reviewed trial import.
+- Confirm the reviewed `Health` and `Tag History` sheets match the two vaccination workbooks and tag inventory, including how blank/No/Yes and tag-link ambiguities should display. Separately identify the authoritative living-herd roster and how it is updated.
 - Verify the November roster, current living animals, new bull identity, and how old/reused tags are distinguished.
 - Confirm the 45-day / nine-month projection and explain the 90-day reference.
 - Supply approved vaccine/deworm schedules and withdrawal periods.
@@ -93,15 +93,15 @@ The client has requested a local weather view and roughly four-to-five-day outlo
 - Confirm feed bucket weight, recipe quantities, and ingredient costs.
 - Confirm user devices, who will maintain records, access roles, preferred notifications, expected internet availability, and any existing eight-tab proposal.
 - Ask the client to define “low maintenance”: who can enter and correct records, who is the ongoing contact, what training is realistic, and what service interruption or data-loss recovery they expect.
-- Have Carlos and the client review the consolidated workbook's 59 flags together and approve a representative import sample before the team maps the full history.
+- Have Carlos and the client disposition the consolidated workbook's 59 broader roster/linkage flags before importing those sheets.
 - Confirm whether the provided processor fee quote is current and how each per-pound/fixed fee is billed; request the referenced grazing-information document and confirm the acreage/paddock details.
 - Review the [December 4 meeting brief](CLIENT_MEETING_2026-12-04.md): settle the 15-versus-20-acre discrepancy, weather sources/alert behavior, weak-signal entry/sync, tag conventions and explicit parentage, and a client-reviewed import sample.
 
 ## Updated implementation order
 
 1. Review the `php-backend` branch contract and keep the frontend/backend field names aligned. Avoid production-like client data in the demo JSON store.
-2. In the client meeting, identify the current authoritative database, record ownership, animal identity rules, and one day-to-day workflow to build first.
-3. Inventory and stage a small representative data sample. Preserve source sheet/row and verbatim notes; flag duplicate, missing, approximate, and conflicting entries for client review.
+2. Treat the two vaccination workbooks and tag inventory as client-reviewed scope; verify the consolidated `Health` and `Tag History` mapping against them. Identify the authoritative herd roster and record ownership separately.
+3. Stage remaining herd/birth/feed data only after preserving source sheet/row and verbatim notes; flag duplicate, missing, approximate, and conflicting entries for client review.
 4. Confirm the IONOS plan against the checklist before purchase or deployment. Record the selected database, automatic backup/restore procedure, and who owns updates.
 5. Implement the production database adapter and migrations, then authentication and roles, before putting real client data or public write access on the internet.
 6. Wire the phone-first frontend to one complete read/write workflow and validate it with the client before importing the full herd history.

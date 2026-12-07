@@ -19,6 +19,7 @@
 ## What was shown or proposed by the team
 
 - The team showed the static demo with five views, illustrative records, and no connection to the client's database.
+- The client referred the team to the supplied `Magwood HerdCycle Pro Herd Management.docx` and dashboard example for feature/tab direction. That proposal describes a broader module set; it remains a concept document, so the six current prototype destinations are a grouped proposal pending client confirmation.
 - A dashboard mockup was discussed as visual inspiration. The client did not validate its metrics as operational facts.
 - The team offered to connect the existing website's “Explore demo” link to the prototype. The conversation does not establish approval for a redesign or a production deployment with client data.
 - Voice capture and centralized source links are product directions to prototype and validate, not delivered integrations.
@@ -53,6 +54,6 @@ Voice input, offline synchronization, automated weather alerts, feed/forage guid
 ## Team follow-up
 
 - **Frontend (Noah):** Prototype fast vaccination/tag capture and keep the weather card clearly sourced and timestamped; retain a clear manual path if speech entry is unreliable.
-- **Data staging:** Send a concise import-field template and sample request; preserve original values and source locations, and hold uncertain matches for review.
+- **Data staging:** User reports client review is complete for the two vaccination workbooks and tag inventory. The demo uses the consolidated tracker's `Health` and `Tag History` sheets with source locations; verify the mapping against those reviewed source files. The larger herd roster and its review flags remain separate work.
 - **Backend/integration:** Keep client data out of the demo JSON store. Confirm SQL, authentication, backup/restore, and IONOS constraints before production use.
 - **Client liaison:** Ask the acreage, weather-source, offline, tag, and sample-review questions above; record answers with date and owner.

@@ -24,7 +24,7 @@ The meeting transcript confirms and sharpens the client's priorities:
 - **Cattle identity:** The client explained a possible numbering convention that relates calves to dams, with color/type variants and suffixes as a herd grows. Tags can still be lost or replaced. Use it as a client preference to test; keep immutable app IDs and explicit dam links so a tag pattern never silently asserts identity or parentage.
 - **Animal lifecycle:** The client described heifers becoming cows after their first calf, and described herd-retention decisions based on calving productivity and age. These statements need precise confirmation before they become rules or alerts. Keep dated history and human-reviewed prompts; do not auto-classify, cull, or prescribe breeding actions.
 - **Devices:** The client confirmed Android phones and an Android tablet. The tablet is used less often; phone-first layout remains the priority.
-- **Data workflow:** The client asked the team to import the spreadsheets into the app and offered to combine vaccination records into the workbook if needed. The team should first provide a field/format specification and reconcile a sample with the client/Carlos. The consolidated tracker remains unverified.
+- **Data workflow:** The client asked the team to import the spreadsheets into the app and offered to combine vaccination records into the workbook if needed. The user later reported client review is complete for the two vaccination workbooks and tag inventory. The demo imports the consolidated tracker's `Health` and `Tag History` sheets, preserving source references (336 health rows; 26 tag-history rows). This does not verify the full consolidated tracker: the animal roster, births, finance/feed data, and 59 review flags remain a separate scope.
 - **Visual direction:** The dashboard mockup was inspiration, and the team offered to connect the existing website's “Explore demo” button to the app. The client acknowledged the offer, but did not explicitly approve a production website redesign or deployment in the transcript.
 
 ### Conflict to reconcile
@@ -33,7 +33,7 @@ The December 2 written feedback reports 15 acres planted for winter grazing in 2
 
 ## Proposed product implications
 
-1. Keep the responsive app phone-first with the existing five destinations. Use the dashboard as the central daily landing view for today's record queue, local weather, and sourced reminders. Do not copy mock metrics.
+1. Keep the responsive app phone-first. The prototype currently groups work into six destinations: Overview, Herd, Health, Calendar, Grazing, and Operations. Use the dashboard as the central daily landing view for today's record queue, local weather, and sourced reminders. Do not copy mock metrics.
 2. Prioritize fast, structured field capture for vaccination and tagging, alongside birth, weight, treatment, move, and general notes. Voice can be explored after the manual flow is dependable; it must be possible to correct the interpreted entry before saving.
 3. Design a local weather panel for current conditions and a four-to-five-day forecast, plus severe-weather and drought context if a reliable source is selected. Show source and “updated at” time. Use external data for observation/alerts, while planting and grazing actions remain client decisions until rules are confirmed.
 4. For weak-signal areas, determine whether drafts may wait until the user regains a connection. If needed, design an explicit offline queue with a visible “saved on this phone / pending sync” state and duplicate/conflict review. Existing browser-local demo storage is not secure multi-user storage, backup, or production offline synchronization.
@@ -42,7 +42,7 @@ The December 2 written feedback reports 15 acres planted for winter grazing in 2
 
 ## Consolidated workbook review
 
-The uploaded `ChatGPT_Consolidated_Cattle_Tracker_4DEC26.xlsx` is a useful reconciliation aid, not a verified roster. Its accompanying notes explicitly say it has not been reconciled with the client and that the original source files remain unchanged.
+The uploaded `ChatGPT_Consolidated_Cattle_Tracker_4DEC26.xlsx` is a useful reconciliation aid, not a verified roster. Its accompanying notes explicitly say the full workbook has not been reconciled with the client and that the original source files remain unchanged. Per the user's later update, the client reviewed the vaccination workbooks and tag inventory; only the corresponding `Health` and `Tag History` sheets are included in the demo. Do not infer approval of the other tabs from this limited review.
 
 Workbook contents reported in the accompanying notes and confirmed from sheet structure:
 
@@ -60,7 +60,7 @@ The workbook retains the existing 45-day postpartum plus nine-calendar-month con
 
 ### Import guidance
 
-- Start with a client-reviewed sample of current adults, calves, and a few linked historical events; do not bulk-import all 239 records.
+- The reviewed vaccination/tag-history sheets are staged in the prototype. For animal profiles and herd totals, start with a client-reviewed sample of current adults, calves, and linked events; do not bulk-import all 239 animal rows.
 - Keep permanent internal IDs separate from tag strings. Tag color/type and handwritten, white, yellow, green, or red descriptions may be part of the identifier and must be preserved as entered.
 - Leave uncertain calves unassigned. Require a source-backed dam link and client review before attaching them.
 - Import health entries as historical observations (“recorded as given,” “recorded as not given,” or “not recorded”). Do not derive current care schedules from old worksheets.
@@ -118,14 +118,15 @@ Before adding calculations, ask whether these figures remain current, whether ea
 
 ## Pending material
 
-- Client review of the transcript-derived open decisions in [December 4 meeting brief](CLIENT_MEETING_2026-12-04.md).
+- Client/Carlos disposition of the consolidated tracker's 59 animal-roster/linkage flags and confirmation of the authoritative current roster.
 - “Recommended Grazing Information For Magwood Triple C D 3DEC26” or the Google/source research material mentioned in the meeting invite; not attached in this batch.
 - Client/Carlos review results for the consolidated workbook's 59 verification items.
 - Confirmation of the legacy IONOS plan's PHP version/extensions, SQL connectivity, Composer/SSH access, document-root controls, and database backup/restore process.
 
 ## Sources reviewed
 
-- `Magwood HerdCycle Pro Herd Management.docx` — broad concept proposal. Treat advanced recommendations, analytics, integrations, and subscription tiers as aspirational ideas, not client-approved requirements.
+- `Magwood HerdCycle Pro Herd Management.docx` — broad concept and tab/module proposal. Treat advanced recommendations, analytics, integrations, and subscription tiers as aspirational until the client confirms scope.
+- `codex_mega_prompt_herd_app.md` — team planning prompt with proposed architecture, phased scope, and extensive draft business rules. These are implementation hypotheses, not client-approved policy; especially defer health, feeding, culling, breeding, grazing, and AI rules until confirmed.
 - `questions for magwood ranch Feedback 2DEC26.pdf` — client answers and supplied dashboard image.
 - `ChatGPT Notes For Consolidated Cattle Tracking Workbook 4DEC26.docx` and `ChatGPT_Consolidated_Cattle_Tracker_4DEC26.xlsx` — draft consolidation description and review workbook.
 - `CATTLE VACCINATIONS 13DEC2022.xlsx` and `CATTLE VACCINATIONS 6&20MAR2023.xlsx` — historical vaccination/pregnancy-check data and dated notes.
