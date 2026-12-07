@@ -9,21 +9,46 @@ var animals = [
   { id: "animal-1347", tag: "#1347", former: "Herd bull", kind: "Bull", status: "Historical: died", note: "The source notes record this herd bull as deceased. Kept here as a historical example." }
 ];
 
-var events = [
+var seedEvents = [
   { type: "Tag history", text: "#20 White was formerly #8 White", meta: "Source note • date not recorded", time: "Identity" },
   { type: "Birth note", text: "Calf reported for #3", meta: "Week of March 15, 2025 • approximate", time: "Birth" },
   { type: "Herd update", text: "New calf reported for #14", meta: "July 13, 2026 • source note", time: "Birth" }
 ];
+var demoEventsKey = "magwood-demo-events-v1";
+var events = loadDemoEvents();
 
 var navLabels = {
   overview: "Overview",
   herd: "Herd",
+  health: "Health",
   calendar: "Calendar",
   grazing: "Grazing",
   operations: "Operations"
 };
 var activeView = "overview";
 var toastTimer;
+
+function loadDemoEvents() {
+  try {
+    var saved = window.localStorage.getItem(demoEventsKey);
+    var parsed = saved ? JSON.parse(saved) : null;
+    if (Array.isArray(parsed) && parsed.every(function (item) {
+      return item && typeof item.type === "string" && typeof item.text === "string" && typeof item.meta === "string" && typeof item.time === "string";
+    })) return parsed;
+  } catch (error) {
+    // Storage can be unavailable in private browsing or restricted contexts.
+  }
+  return seedEvents.slice();
+}
+
+function saveDemoEvents() {
+  try {
+    window.localStorage.setItem(demoEventsKey, JSON.stringify(events));
+    return true;
+  } catch (error) {
+    return false;
+  }
+}
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, function (char) {
@@ -46,6 +71,7 @@ function localDate() {
 
 function openEvent(type) {
   var dialog = document.getElementById("eventDialog");
+  document.getElementById("eventForm").reset();
   var select = document.getElementById("eventType");
   select.value = type || "Note";
   document.getElementById("dialogTitle").textContent = (type || "Note") === "Note" ? "Add a quick record" : "Record " + (type || "an event").toLowerCase();
@@ -53,7 +79,44 @@ function openEvent(type) {
   document.getElementById("eventAnimal").innerHTML = '<option value="Herd group">Herd group</option>' + animals.map(function (animal) {
     return '<option value="' + escapeHtml(animal.id) + '">' + escapeHtml(animal.tag) + "</option>";
   }).join("");
+  updateTypeFields();
   dialog.showModal();
+}
+
+function updateTypeFields() {
+  var type = document.getElementById("eventType").value;
+  var requiredByType = {
+    Weight: ["weight_value"],
+    Treatment: ["product"],
+    "Tag change": ["new_tag"],
+    "Paddock move": ["to_paddock"]
+  };
+  document.querySelectorAll(".type-fields").forEach(function (fieldset) {
+    var active = fieldset.getAttribute("data-event-type") === type;
+    fieldset.hidden = !active;
+    fieldset.querySelectorAll("input, select").forEach(function (input) {
+      input.required = active && (requiredByType[type] || []).includes(input.name);
+    });
+  });
+}
+
+function eventDetails(form, type) {
+  var read = function (name) { return String(form.get(name) || "").trim(); };
+  if (type === "Birth") {
+    var calf = read("calf_description");
+    return calf ? "Calf reported: " + calf : "Calf details not recorded";
+  }
+  if (type === "Weight") return "Weight recorded: " + read("weight_value") + " " + read("weight_unit");
+  if (type === "Treatment") {
+    var treatment = "Product recorded: " + read("product");
+    return treatment + (read("dose_as_entered") ? "; dose as entered: " + read("dose_as_entered") : "; dose not recorded");
+  }
+  if (type === "Tag change") return "New tag recorded: " + read("new_tag") + ". Sample animal data was not changed.";
+  if (type === "Paddock move") {
+    var origin = read("from_paddock") || "not recorded";
+    return "Move recorded: " + origin + " to " + read("to_paddock");
+  }
+  return "";
 }
 
 function closeDialog() {
@@ -132,6 +195,20 @@ function renderCalendar() {
     '</div></section>';
 }
 
+function renderHealth() {
+  var healthEvents = events.filter(function (event) { return /treatment|vaccin|health/i.test(event.type + " " + event.text); });
+  return '<section class="panel"><div class="panel-header"><div><h2>Vaccination and treatment records</h2><p>Record history as entered; no schedules or care recommendations are generated.</p></div><button class="primary-button" data-action="open-event" data-type="Treatment"><span>＋</span> Record treatment</button></div>' +
+    '<div class="callout">Client review is complete, but these demo rows remain illustrative until the team stages and the client approves a specific import file. Historical treatment notes are not current protocols.</div>' +
+    '<div class="activity-list" style="margin-top:14px">' + (healthEvents.length ? activityRowsFor(healthEvents) : '<p class="empty-state">No health events recorded in this browser yet.</p>') + '</div>' +
+    '<div class="panel-header" style="margin-top:18px"><div><h2>Tagging and identity</h2><p>Keep changes dated and tied to an internal animal ID.</p></div><button class="secondary-button" data-action="open-event" data-type="Tag change">＋ Record tag change</button></div></section>';
+}
+
+function activityRowsFor(list) {
+  return list.slice(0, 8).map(function (event) {
+    return '<div class="activity-row"><span class="activity-icon">✚</span><div><p class="activity-text"><strong>' + escapeHtml(event.type) + ':</strong> ' + escapeHtml(event.text) + '</p><p class="activity-meta">' + escapeHtml(event.meta) + '</p></div><span class="activity-time">' + escapeHtml(event.time) + '</span></div>';
+  }).join("");
+}
+
 function renderGrazing() {
   var cards = [];
   for (var i = 1; i <= 8; i++) {
@@ -172,6 +249,10 @@ function render() {
     title.textContent = "Calendar";
     subtitle.textContent = "Separate estimated dates from confirmed events.";
     content.innerHTML = renderCalendar();
+  } else if (activeView === "health") {
+    title.textContent = "Health & identification";
+    subtitle.textContent = "Capture vaccinations, treatments, and tag changes as recorded.";
+    content.innerHTML = renderHealth();
   } else if (activeView === "grazing") {
     title.textContent = "Grazing";
     subtitle.textContent = "Keep paddock names and move history in one place.";
@@ -206,7 +287,15 @@ document.addEventListener("click", function (event) {
   if (action === "open-event") openEvent(actionButton.getAttribute("data-type"));
   else if (action === "close-dialog") closeDialog();
   else if (action === "open-animal") openAnimal(actionButton.getAttribute("data-id"));
+  else if (action === "reset-demo") {
+    events = seedEvents.slice();
+    try { window.localStorage.removeItem(demoEventsKey); } catch (error) {}
+    render();
+    showToast("Demo changes cleared from this browser.");
+  }
 });
+
+document.getElementById("eventType").addEventListener("change", updateTypeFields);
 
 document.getElementById("eventForm").addEventListener("submit", function (event) {
   event.preventDefault();
@@ -216,6 +305,8 @@ document.getElementById("eventForm").addEventListener("submit", function (event)
   var type = String(form.get("type"));
   var date = String(form.get("date"));
   var notes = String(form.get("notes") || "").trim();
+  var details = eventDetails(form, type);
+  if (details) notes = notes ? details + " — " + notes : details;
   var who = animal ? animal.tag : "Herd group";
   var record = createDemoEvent({
     type: type,
@@ -226,9 +317,10 @@ document.getElementById("eventForm").addEventListener("submit", function (event)
     approximate: Boolean(form.get("approximate"))
   });
   events.unshift(record);
+  var saved = saveDemoEvents();
   document.getElementById("eventDialog").close();
   render();
-  showToast("Record added to this demo session.");
+  showToast(saved ? "Demo record saved in this browser." : "Demo record added until this page closes.");
 });
 
 document.querySelector(".banner-close").addEventListener("click", function () {

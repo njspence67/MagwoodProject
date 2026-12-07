@@ -80,6 +80,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .mobile-brand { display: none; }
 .demo-banner { display: flex; align-items: center; gap: 10px; margin: 20px 38px 0; padding: 10px 13px; background: #fff9ed; border: 1px solid #f0e4c9; border-radius: 9px; color: #846b44; font-size: 10px; }
 .demo-banner strong { color: #6f572f; }
+.reset-demo { flex: 0 0 auto; border: 1px solid #dccba6; border-radius: 6px; padding: 5px 8px; background: transparent; color: #6f572f; font: inherit; cursor: pointer; }
+.reset-demo:hover { background: #fff3d9; }
 .banner-icon { width: 17px; height: 17px; flex: 0 0 17px; display: grid; place-items: center; border-radius: 50%; background: #ead9b8; color: #70582f; font-size: 11px; font-weight: 700; }
 .banner-close { margin-left: auto; border: 0; background: transparent; color: #a08a65; font-size: 17px; }
 .page-wrap { max-width: 1450px; padding: 27px 38px 55px; margin: 0 auto; }
@@ -202,6 +204,11 @@ h1 { margin-bottom: 6px; font: 700 25px 'Manrope', sans-serif; letter-spacing: -
 .dialog input:not([type=checkbox]), .dialog select, .dialog textarea { width: 100%; min-height: 39px; padding: 9px 10px; border: 1px solid #dfe5de; border-radius: 7px; background: #fff; color: var(--ink); font-size: 10px; }
 .dialog textarea { resize: vertical; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 13px; }
+.type-fields { min-width: 0; margin: 0 0 13px; padding: 10px; border: 1px solid var(--line); border-radius: 9px; }
+.type-fields[hidden] { display: none; }
+.type-fields legend { padding: 0 5px; color: #68766b; font-size: 9px; font-weight: 700; }
+.type-fields label { margin-bottom: 8px; }
+.type-fields label:last-child { margin-bottom: 0; }
 .dialog .checkbox-label { display: flex; align-items: center; min-height: 39px; gap: 8px; font-weight: 500; }
 .checkbox-label input { width: 15px; height: 15px; accent-color: var(--green); }
 .form-hint { margin: 0; color: #8b958d; font-size: 8px; }
@@ -237,6 +244,7 @@ h1 { margin-bottom: 6px; font: 700 25px 'Manrope', sans-serif; letter-spacing: -
   .sample-badge { font-size: 8px; }
   .icon-button { width: 31px; height: 31px; }
   .demo-banner { margin: 12px 13px 0; align-items: flex-start; padding: 9px; font-size: 9px; line-height: 1.45; }
+  .reset-demo { margin-left: auto; white-space: nowrap; }
   .banner-close { display: none; }
   .page-wrap { padding: 22px 13px 90px; }
   .page-heading { align-items: flex-start; margin-bottom: 17px; }

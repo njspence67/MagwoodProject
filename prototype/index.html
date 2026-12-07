@@ -24,6 +24,7 @@
       <nav class="nav-list">
         <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Overview</button>
         <button class="nav-item" data-view="herd"><span class="nav-icon">♧</span>Herd <span class="nav-count">58</span></button>
+        <button class="nav-item" data-view="health"><span class="nav-icon">✚</span>Health</button>
         <button class="nav-item" data-view="calendar"><span class="nav-icon">▦</span>Calendar</button>
         <button class="nav-item" data-view="grazing"><span class="nav-icon">⌁</span>Grazing</button>
         <button class="nav-item" data-view="operations"><span class="nav-icon">▤</span>Operations</button>
@@ -54,7 +55,8 @@
 
       <div class="demo-banner">
         <span class="banner-icon">i</span>
-        <span><strong>Prototype with sample records.</strong> Counts, dates, animal statuses, and rotation timing are not verified client data.</span>
+        <span><strong>Prototype with sample records.</strong> Not verified client data. New demo records save only in this browser.</span>
+        <button type="button" class="reset-demo" data-action="reset-demo">Reset demo</button>
         <button type="button" class="banner-close" aria-label="Dismiss notice">×</button>
       </div>
 
@@ -75,6 +77,7 @@
   <nav class="mobile-nav" aria-label="Mobile navigation">
     <button class="mobile-nav-item active" data-view="overview"><span>◫</span>Home</button>
     <button class="mobile-nav-item" data-view="herd"><span>♧</span>Herd</button>
+    <button class="mobile-nav-item" data-view="health"><span>✚</span>Health</button>
     <button class="mobile-nav-add" data-action="open-event" data-type="Note" aria-label="Add a quick record">＋</button>
     <button class="mobile-nav-item" data-view="calendar"><span>▦</span>Calendar</button>
     <button class="mobile-nav-item" data-view="grazing"><span>⌁</span>Grazing</button>
@@ -100,10 +103,53 @@
         </label>
         <label class="checkbox-label"><input type="checkbox" name="approximate"> Approximate</label>
       </div>
+      <fieldset id="birthFields" class="type-fields" data-event-type="Birth" hidden>
+        <legend>Calf details</legend>
+        <label>Calf description or tag
+          <input name="calf_description" autocomplete="off" placeholder="Example: untagged brown calf">
+        </label>
+      </fieldset>
+      <fieldset id="weightFields" class="type-fields" data-event-type="Weight" hidden>
+        <legend>Weight</legend>
+        <div class="form-row">
+          <label>Weight
+            <input name="weight_value" type="number" min="0.1" step="0.1" inputmode="decimal" placeholder="e.g. 520">
+          </label>
+          <label>Unit
+            <select name="weight_unit"><option value="lb">lb</option><option value="kg">kg</option></select>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset id="treatmentFields" class="type-fields" data-event-type="Treatment" hidden>
+        <legend>Treatment as recorded</legend>
+        <label>Product
+          <input name="product" autocomplete="off" placeholder="Enter the product used">
+        </label>
+        <label>Dose as entered
+          <input name="dose_as_entered" autocomplete="off" placeholder="Leave blank if not recorded">
+        </label>
+      </fieldset>
+      <fieldset id="tagFields" class="type-fields" data-event-type="Tag change" hidden>
+        <legend>Identifier update</legend>
+        <label>New tag or identifier
+          <input name="new_tag" autocomplete="off" placeholder="Include color/type if known">
+        </label>
+      </fieldset>
+      <fieldset id="moveFields" class="type-fields" data-event-type="Paddock move" hidden>
+        <legend>Move details</legend>
+        <div class="form-row">
+          <label>From paddock
+            <input name="from_paddock" autocomplete="off" placeholder="Optional">
+          </label>
+          <label>To paddock
+            <input name="to_paddock" autocomplete="off" placeholder="Enter destination">
+          </label>
+        </div>
+      </fieldset>
       <label>What happened?
         <textarea name="notes" rows="3" placeholder="Short note. You can add more detail later."></textarea>
       </label>
-      <p class="form-hint">This demo keeps the record in this browser session only.</p>
+      <p class="form-hint">Demo only: this entry is saved in this browser, not in the ranch database.</p>
       <div class="dialog-actions">
         <button class="secondary-button" type="button" data-action="close-dialog">Cancel</button>
         <button class="primary-button" type="submit">Save record</button>

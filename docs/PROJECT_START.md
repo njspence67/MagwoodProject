@@ -2,34 +2,38 @@
 
 ## Current target
 
-The GitHub repository is connected and currently contains only its starter README. Trello shows Sprint 1 focused on selecting services and dividing research, with a demo or prototype expected by the end of Sprint 2. The fastest useful result is therefore a reviewable phone-first prototype with one complete herd-record workflow, followed by a technical decision based on the actual IONOS plan.
+The team has presented the demo and selected IONOS hosting. The account is on a legacy plan described as roughly equivalent to standard hosting; verify the actual account features rather than current plan names. A teammate has uploaded a Laravel/PHP backend prototype on the separate `php-backend` branch. Keep it as the provisional backend path, but validate its deployment requirements against the legacy account before production work. The client confirmed cellphone/Wi-Fi use with weak cellular areas and asked for a low-maintenance app that is easy to update. The static phone-first prototype remains the client-review surface while the team scopes field use and reconciles the consolidated workbook.
 
-This document is a working recommendation. It does not represent client approval of the unresolved rules below.
+This document is a working recommendation. It does not represent client approval of the unresolved rules below. See [Client database and direction discovery](CLIENT_DISCOVERY_AND_DEPLOYMENT.md) for the next meeting agenda and backend/hosting readiness checklist.
+
+The December 2 client feedback, December 4 meeting transcript, and December 4 draft consolidated tracker are captured in [Client feedback intake](CLIENT_FEEDBACK_2026-12-02.md) and the [meeting brief](CLIENT_MEETING_2026-12-04.md). The consolidated workbook is explicitly unreconciled; its 239 animal rows include historical/provisional records and its Review tab contains 59 flags. Use it to guide client-assisted review, not as an import-ready source of truth.
 
 ## What the team workspace adds
 
-- The current Trello plan has two active Sprint 1 tasks: selecting a database/hosting/delivery path and deciding how to divide the next research/build work. Keep that decision and a reviewable Sprint 2 demo as the near-term goal.
-- The Trello backlog contains inventory and admin user stories, plus broader ideas for voice, weather, local farm information, butcher prices, feed advice, and AI. These support the later product direction; they should not block the first demo.
+- The earlier Trello plan focused on selecting services, splitting research, and preparing the demo that has now been presented. Use the board to track the next client meeting, database/hosting decision, and one end-to-end workflow instead of carrying forward the old demo milestone.
+- The Trello backlog contains inventory and admin user stories, plus broader ideas for voice, weather, local farm information, butcher prices, feed advice, and AI. December 4 moved sourced local weather and quick vaccination/tagging entry into the next slice for validation; feed advice and AI remain later ideas.
 - The Teams “data from client” folder contains the birthing workbook and a ZIP with four cattle photos. The ZIP does not contain the earlier eight-tab app proposal.
 - The accessible OneNote tab currently shows an empty Loop paragraph rather than project notes. Trello is the clearer source for sprint planning until the notebook is populated.
+- The `php-backend` branch now contains a Laravel 13 API prototype that preserves animal and event concepts and includes a local demo file store. It has not been integrated with the front end or deployed to IONOS. It has no production database adapter or authentication; the backend README explicitly blocks production herd endpoints until those are implemented.
+- Client feedback gives the project concrete constraints: smartphones, Wi-Fi with weak cellular pockets, low maintenance/easy record updates, Elba/Coffee County context, rotational grazing and winter pasture notes, and a dated meat-processor fee quote. These details and their verification needs are in the client feedback intake note.
 
 ## Product order
 
-1. Establish and search the herd baseline.
-2. Open an animal record that preserves identity when tags change or get reused.
-3. Record a birth, weight, treatment, tag change, or paddock move with minimal typing.
-4. Review the history and upcoming work from the dashboard.
-5. Add feedlot, finishing cost, butcher, and sales workflows after the core record path works.
-6. Treat voice, offline synchronization, weather, and AI as later slices. For real ranch use, security, backup, and offline behavior must be completed before launch.
+1. Establish and search a client-reviewed herd baseline; preserve uncertain records for review.
+2. Open an animal record that preserves identity when tags change or get reused, with explicit reviewed dam/calf links.
+3. Make vaccination and tag-change capture quick and structured; retain dependable manual entry and let users correct a draft before saving.
+4. Show history and a short daily queue on the dashboard. Add a local four-to-five-day weather view with source and update time after selecting a sustainable data source; keep alerts as sourced observations, not care or fieldwork recommendations.
+5. Keep ordinary cow-calf/stockyard sales distinct from the developing feedlot/finishing workflow.
+6. Validate the weak-signal workflow on Android phones. Decide whether local drafts and later sync are needed before implementing sync; voice input, notifications, AI, feed advice, and automated care guidance remain later slices. Production use still requires security, database, and backup readiness.
 
 ## Recommended work split
 
-| Person | Ownership | Sprint 2 deliverable |
+| Person | Ownership | Next deliverable |
 |---|---|---|
 | Noah, front end | Phone-first interaction design and prototype; align screens to a shared event and animal shape. | Roster, animal detail, quick event capture, overview, grazing view. |
-| Brendan | Data model and backend/hosting research; report what the IONOS plan supports. | One-page stack recommendation and a draft animal/event API shape. |
-| Mason | Client-data staging and domain rule review; keep raw notes and identify ambiguous matches. | Import map and a short confirmation list for Carlos and Charleene. |
-| Nicholas | Operations flows, integration scenarios, and handoff planning. | Grazing/feedlot/booking acceptance scenarios and outline of the walkthrough. |
+| Brendan | Own the PHP backend and IONOS compatibility check; document the real database/auth route. | Backend review, exact hosting capability matrix, and deployment recommendation. |
+| Mason | Client-data inventory and migration staging; keep raw notes and identify ambiguous matches. | Source-of-truth map, sample import, and client confirmation list. |
+| Nicholas | Operations workflows, integration scenarios, and low-maintenance handoff. | Client meeting facilitation, workflow acceptance scenarios, and support/ownership outline. |
 
 The names are a suggested split based on the current team, not an assessment of individual skills. Reassign if someone has a stronger fit for another workstream.
 
@@ -37,7 +41,7 @@ The names are a suggested split based on the current team, not an assessment of 
 
 ### 1. IONOS plan and runtime
 
-Do not select a production stack until someone checks the exact IONOS plan. Keep the first UI prototype dependency-free. If the plan supports Node services, use the proposed TypeScript/React front end and Node API. If it only supports shared PHP hosting, use Laravel and Vue/Inertia. Keep MariaDB only if the selected hosting tier supports it reliably. Do not spend Sprint 2 scaffolding both paths.
+Use the Laravel/PHP branch as the provisional backend direction; do not keep building a second backend in parallel. Before the team commits the hosting plan, verify the exact plan supports PHP 8.3+, the required Laravel extensions, the same PHP version in web and CLI, Composer installation/deployment, a reachable SQL database with PDO support, a private writable storage area, HTTPS, and a safe way to point the domain at `backend/public`. Ask IONOS whether the plan supplies automated database backups and how restoration works. If any requirement is missing or the client would have to manage a server, price a managed option before choosing a VPS. The production data must live in a database; the branch's JSON file store is only for local demo use. See the deployment checklist in [Client database and direction discovery](CLIENT_DISCOVERY_AND_DEPLOYMENT.md).
 
 ### 2. App name and earlier tab proposal
 
@@ -67,7 +71,7 @@ Start with actual feed logs: date, animal/group, number of buckets, bucket weigh
 
 ### 8. Current herd and tag history
 
-Use the November 8 roster as an import candidate, not as the active truth. Stage every row, preserve the original note and source sheet/row, and ask a person to resolve uncertain matches. Give each animal an internal immutable ID; tags are dated aliases that can change or be reused. Keep #1347 historical because the source says the herd bull died; do not assume the replacement bull’s identity.
+Use the November 8 roster and December 4 consolidated tracker as reconciliation inputs, not active truth. The consolidated workbook contains historical/provisional animals and 59 review flags; do not bulk-import all records. Stage source rows, preserve original notes and source sheet/row, and ask a person to resolve uncertain matches. Give each animal an internal immutable ID; tags are dated aliases that can change or be reused. Keep #1347 historical because the source says the herd bull died; do not assume the replacement bull’s identity.
 
 ### 9. Users, roles, and devices
 
@@ -77,16 +81,31 @@ Design mobile web first and support installation as a PWA if the hosting choice 
 
 For the demo, use in-app due lists and badges only. For a real release, begin with optional email reminders and browser push after the client chooses timing and recipients. Avoid paid SMS until the team has a budget and the client requests it.
 
-Local weather and butcher-price feeds are useful research items, but defer integrations until the team confirms a reliable Coffee County data source, processor coverage, and any service costs. Display source and retrieval date when those features are eventually added.
+The client has requested a local weather view and roughly four-to-five-day outlook. Research a reliable Coffee County source and its refresh, alert, and cost limits before choosing an integration; show source and retrieval time. Keep drought context sourced and informational. Butcher-price feeds remain deferred until processor coverage and any service costs are understood.
 
 ## Questions to take back to the client
 
-- Verify the November roster, current living animals, and new bull identity.
+- Ask the client to show their current source of truth (including the actual workbook/database and how it is updated), and agree which records can be used for a reviewed trial import.
+- Verify the November roster, current living animals, new bull identity, and how old/reused tags are distinguished.
 - Confirm the 45-day / nine-month projection and explain the 90-day reference.
 - Supply approved vaccine/deworm schedules and withdrawal periods.
 - Name the paddocks, confirm target rotation ranges, and identify separate groups.
 - Confirm feed bucket weight, recipe quantities, and ingredient costs.
-- Confirm the IONOS plan, user devices, roles, preferred notifications, and any existing eight-tab proposal.
+- Confirm user devices, who will maintain records, access roles, preferred notifications, expected internet availability, and any existing eight-tab proposal.
+- Ask the client to define “low maintenance”: who can enter and correct records, who is the ongoing contact, what training is realistic, and what service interruption or data-loss recovery they expect.
+- Have Carlos and the client review the consolidated workbook's 59 flags together and approve a representative import sample before the team maps the full history.
+- Confirm whether the provided processor fee quote is current and how each per-pound/fixed fee is billed; request the referenced grazing-information document and confirm the acreage/paddock details.
+- Review the [December 4 meeting brief](CLIENT_MEETING_2026-12-04.md): settle the 15-versus-20-acre discrepancy, weather sources/alert behavior, weak-signal entry/sync, tag conventions and explicit parentage, and a client-reviewed import sample.
+
+## Updated implementation order
+
+1. Review the `php-backend` branch contract and keep the frontend/backend field names aligned. Avoid production-like client data in the demo JSON store.
+2. In the client meeting, identify the current authoritative database, record ownership, animal identity rules, and one day-to-day workflow to build first.
+3. Inventory and stage a small representative data sample. Preserve source sheet/row and verbatim notes; flag duplicate, missing, approximate, and conflicting entries for client review.
+4. Confirm the IONOS plan against the checklist before purchase or deployment. Record the selected database, automatic backup/restore procedure, and who owns updates.
+5. Implement the production database adapter and migrations, then authentication and roles, before putting real client data or public write access on the internet.
+6. Wire the phone-first frontend to one complete read/write workflow and validate it with the client before importing the full herd history.
+7. Prepare an operator handoff: simple user guide, account recovery, backup/restore owner, dependency-update owner, and a named support contact.
 
 ## Team working agreement
 
@@ -97,7 +116,7 @@ Local weather and butcher-price feeds are useful research items, but defer integ
 - Integrate once each week against the same animal/event examples.
 - Do not add AI or weather integrations until the roster, event history, and ownership of data are reliable.
 
-## Sprint 2 demo script
+## Prototype walkthrough for the next client review
 
 Use one short, connected scenario:
 

@@ -1,0 +1,11 @@
+# Static demo deployment
+
+Upload the contents of this directory to the IONOS webspace folder `demo/` (alongside existing site folders, never over the landing page). Then the demo URL should be `https://herd.thesimplehomestead.com/demo/`.
+
+The public landing-page source is not in this repository. Once the site owner provides it or edit access, update the Explore demo buttons from `#demo` to `/demo/`, preserving the existing landing page content and layout.
+
+This is a static prototype with illustrative records. It has no authentication, production database, or backend connection.
+
+New demo events save only in the visitor's browser local storage and can be removed with the **Reset demo** button. They are not shared with the ranch or other devices and are not backed up.
+
+The event form captures type-specific details for births, weights (lb/kg), treatments (product and dose as entered), tag changes, and paddock moves. These are demo activity notes; they do not update the sample animal roster or provide medical/grazing advice.

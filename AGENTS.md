@@ -4,7 +4,7 @@
 
 `MagwoodProject` is a capstone herd-management application and demo for Magwood Farm in Coffee County, Alabama.
 
-- **Frontend (`codex/field-records-prototype`, also available on `main`):** Dependency-free, phone-first static HTML/CSS/JavaScript in `prototype/`. It has five views: Overview, Herd, Calendar, Grazing, and Operations. It uses illustrative sample records, makes no network requests, and keeps interactions in browser memory; changes do not persist after reloading.
+- **Frontend (`codex/field-records-prototype`, also available on `main`):** Dependency-free, phone-first static HTML/CSS/JavaScript in `prototype/`. It has five views: Overview, Herd, Calendar, Grazing, and Operations. It uses illustrative sample records and makes no network requests. Demo events added by the user are saved in that browser's local storage and can be reset from the demo banner; they are not shared with other devices or stored in the client database.
 - **Backend (`php-backend` branch):** Separate Laravel API prototype. It is not production-ready and must not be exposed publicly or used with client data until its production database, authentication, and deployment requirements are completed.
 
 ## Repository map
@@ -17,6 +17,8 @@
 - `docs/PROJECT_START.md` — product direction, team work split, and implementation order.
 - `docs/DATA_STAGING_PLAN.md` — handling and review plan for client source records.
 - `docs/CLIENT_DISCOVERY_AND_DEPLOYMENT.md` — client discovery questions, IONOS checklist, and production readiness gates.
+- `docs/CLIENT_FEEDBACK_2026-12-02.md` — dated feedback, source-workbook findings, and open client questions.
+- `docs/CLIENT_MEETING_2026-12-04.md` — transcript-derived meeting brief, separating client requests, team proposals, and unresolved decisions.
 - `presentations/` — project presentation artifacts.
 - `deployment/ionos-demo/` — prepared static upload bundle for the separate `/demo/` path; this does not include the landing page.
 - On `php-backend`, `backend/` contains the Laravel API and `scripts/` contains backend helpers. Read `backend/README.md` before changing or deploying it.
