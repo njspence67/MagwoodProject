@@ -1,0 +1,3630 @@
+{
+  "dataset_label": "Client-reviewed history for demo",
+  "source_file": "ChatGPT_Consolidated_Cattle_Tracker_4DEC26.xlsx",
+  "reviewed_at": "2026-12-07",
+  "notice": "Historical records. Product notes are not current treatment guidance. Tag-to-animal links remain subject to the review status and source values.",
+  "vaccinations": [
+    {
+      "Animal ID": "A0063",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#2 (Handwritten)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0063",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#2 (Handwritten)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0063",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#2 (Handwritten)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0120",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#47",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0120",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#47",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0120",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#47",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0121",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#92",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0121",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#92",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0121",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#92",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Castrated",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0077",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#6 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0077",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#6 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0077",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#6 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0040",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#3 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0040",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#3 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0040",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#3 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0046",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#12 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0046",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#12 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0046",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#12 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0038",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#8 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0038",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#8 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0038",
+      "Treatment date": "2022-11-02T00:00:00",
+      "Tag at treatment": "#8 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0035",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "#1 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0035",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "#1 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0035",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "#1 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0065",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "# 9 (White)",
+      "Product / dose in source": "TRIANGLE 10 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0065",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "# 9 (White)",
+      "Product / dose in source": "COVEXIN 8 (BLACK LEG & TETANUS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0065",
+      "Treatment date": "2022-11-03T00:00:00",
+      "Tag at treatment": "# 9 (White)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CALF VACCINATIONS NOV2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0122",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#100 YELLOW (NO TAG)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "NEED TO GET RID OF ~2YRS, MISSING SOME TEETH",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0122",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#100 YELLOW (NO TAG)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "NEED TO GET RID OF ~2YRS, MISSING SOME TEETH",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0122",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#100 YELLOW (NO TAG)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "NEED TO GET RID OF ~2YRS, MISSING SOME TEETH",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0051",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#101 YELLOW (#610)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0051",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#101 YELLOW (#610)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0051",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#101 YELLOW (#610)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0066",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#102 YELLOW (#33)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0066",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#102 YELLOW (#33)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0066",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#102 YELLOW (#33)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0056",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#103 YELLOW (#801)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0056",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#103 YELLOW (#801)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0056",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#103 YELLOW (#801)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0092",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#104 YELLOW (#950)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0092",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#104 YELLOW (#950)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0092",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#104 YELLOW (#950)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0123",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#105YELLOW (#605)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0123",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#105YELLOW (#605)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0123",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#105YELLOW (#605)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0124",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81YELLOW (#503)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #81 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0124",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81YELLOW (#503)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #81 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0124",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81YELLOW (#503)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #81 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0107",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#106 YELLOW (NO TAG)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0107",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#106 YELLOW (NO TAG)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0107",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#106 YELLOW (NO TAG)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0070",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#111 YELLOW (#201)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0070",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#111 YELLOW (#201)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0070",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#111 YELLOW (#201)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0068",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83 YELLOW (#710)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #83 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0068",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83 YELLOW (#710)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #83 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0068",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83 YELLOW (#710)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "CALF #83 WHITE",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "\nWEANING \nCASTRATED",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "\nWEANING \nCASTRATED",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "\nWEANING \nCASTRATED",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "Synovex C",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "Synovex C",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "Synovex C",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0131",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#91W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 20",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0131",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#91W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 20",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0131",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#91W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 20",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0132",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#82W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 21",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0132",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#82W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 21",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0132",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#82W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 21",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0133",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#93W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 22",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0133",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#93W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 22",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0133",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#93W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 22",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0133",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#93W",
+      "Product / dose in source": "Synovex C",
+      "Given?": "Yes",
+      "Remarks": "WEANING \nCASTRATED SYNOVEX C (HELPS GROW)",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 22",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0134",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81W",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "NOT WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 23",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0134",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "NOT WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 23",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0134",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#81W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "NOT WEANING",
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 23",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0069",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#84 WHITE (#009)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 27",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0069",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#84 WHITE (#009)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 27",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0069",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#84 WHITE (#009)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 27",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0090",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#107 YELLOW (#001)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 28",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0090",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#107 YELLOW (#001)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 28",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0090",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#107 YELLOW (#001)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 28",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0135",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#108 YELLOW (#008)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 29",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0135",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#108 YELLOW (#008)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 29",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0135",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#108 YELLOW (#008)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 29",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0086",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#109 YELLOW (#007)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 30",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0086",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#109 YELLOW (#007)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 30",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0086",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#109 YELLOW (#007)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 30",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0100",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#110 YELLOW (#006)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 31",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0100",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#110 YELLOW (#006)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 31",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0100",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "#110 YELLOW (#006)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 31",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0053",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 112 YELLOW (#002)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 32",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0053",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 112 YELLOW (#002)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 32",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0053",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 112 YELLOW (#002)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 32",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0020",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 113 YELLOW (#005)",
+      "Product / dose in source": "CATTLEMASTER 4+ VL5 (RESPIRATORY- PREVENTATIVE) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 33",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0020",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 113 YELLOW (#005)",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 33",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0020",
+      "Treatment date": "2022-12-13T00:00:00",
+      "Tag at treatment": "# 113 YELLOW (#005)",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 13DEC2022.xlsx | CATTLE VACCINATIONS 13DEC2022 | row 33",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull ",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": " \nCASTRATING",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": " \nCASTRATING",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": " \nCASTRATING",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": " \nCASTRATING",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull \nSEMEN Check (35CM) 23 Good, 73 bad",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull \nSEMEN Check (35CM) 23 Good, 73 bad",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull \nSEMEN Check (35CM) 23 Good, 73 bad",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Keeping bull \nSEMEN Check (35CM) 23 Good, 73 bad",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Fungus (Ringworm), not treated requires constant retreatment",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Removed wart on ear",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": "Removed wart on ear",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": "Removed wart on ear",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Removed wart on ear",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-06T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 6MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0136",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#9W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0137",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#23W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0138",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#1W",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0139",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#19Y",
+      "Product / dose in source": "DECTOMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0140",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#3W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0126",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#85W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 9",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0141",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#2W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 10",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0142",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#47W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 11",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0143",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#92W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0127",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#86W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0144",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag, Ripped Ear",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 14",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0145",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#13W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0146",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#39Y",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0129",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#88W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0128",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#87W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0125",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#83W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0147",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "No Tag",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 20",
+      "Current tag linked": "Untagged"
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "Bovi Shield Gold 1 Shot (RESPIRATORY- PREVENTATIVE) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "ULTRA CHOICE 7 (BLACK LEG & TETANUS) (2 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "Draxin DKP (Antibiotic) ()",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0130",
+      "Treatment date": "2023-03-20T00:00:00",
+      "Tag at treatment": "#90W",
+      "Product / dose in source": "DEXTAMAX (DEWORMER) (5 ML)",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 20MAR2023 | row 24",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0148",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#210W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0149",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#202W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0150",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#125Wa( (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0151",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#221W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0152",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#219W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0153",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#49W",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0154",
+      "Treatment date": "2023-04-22T00:00:00",
+      "Tag at treatment": "#212W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0155",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#215W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0156",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#211W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0157",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#213W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0158",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#207W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0159",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#218W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0160",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#204W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0161",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#201W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0162",
+      "Treatment date": "2023-04-23T00:00:00",
+      "Tag at treatment": "#206W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 22APR2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0148",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#210W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0148",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#210W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0148",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#210W (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 2",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0149",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#202W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0149",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#202W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0149",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#202W (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 3",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0150",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#125Wa( (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0150",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#125Wa( (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0150",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#125Wa( (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 4",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0151",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#221W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0151",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#221W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0151",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#221W (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 5",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0152",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#219W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0152",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#219W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0152",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#219W (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 6",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0153",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#49W",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0153",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#49W",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0153",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#49W",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 7",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0154",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#212W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0154",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#212W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0154",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#212W (HW)",
+      "Product / dose in source": "LA 300 (Only give when cow/calf is sick, has hoof rot, or pink ey) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 8",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0155",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#215W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0155",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#215W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 12",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0156",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#211W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0156",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#211W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 13",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0157",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#213W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0157",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#213W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 14",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0158",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#207W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0158",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#207W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 15",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0159",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#218W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0159",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#218W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 16",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0160",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#204W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0160",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#204W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 17",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0161",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#201W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0161",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#201W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": null,
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 18",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0162",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#206W (HW)",
+      "Product / dose in source": "ULTRABAC7 (CLOSTRIDIUM CHAUVOEI-SEPTICUM-NOVYI-SORDELLII-PERFRINGENS) (5 ML)",
+      "Given?": "Yes",
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0162",
+      "Treatment date": "2023-10-16T00:00:00",
+      "Tag at treatment": "#206W (HW)",
+      "Product / dose in source": "IVERMAX (DEWORMER) (5 ML)",
+      "Given?": null,
+      "Remarks": "Tagged",
+      "Source": "CATTLE VACCINATIONS 6&20MAR2023.xlsx | CATTLE VACCINATIONS 16OCT2023 | row 19",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#9",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#1",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#81",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#105",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0051",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#101",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#110",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0090",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#107",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#7",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0072",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#19",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#13",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#4",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#16",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0025",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#33",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#23",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0056",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#103",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0092",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#104",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#12",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#6",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0011",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#22",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#106",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#20",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#3",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "No",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0070",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#111",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0135",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#108",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "No",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#27",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "No",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#204",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": null,
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#219",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": "Identity requires review",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0168",
+      "Treatment date": "2023-08-27T00:00:00",
+      "Tag at treatment": "#1347",
+      "Product / dose in source": "Sprayed dewormer",
+      "Given?": "Yes",
+      "Remarks": null,
+      "Source": "Text messages",
+      "Current tag linked": null
+    }
+  ],
+  "tag_history": [
+    {
+      "Animal ID": "A0005",
+      "Old tag": "HW #10",
+      "New tag historical": "#14 Y",
+      "Date": "2024-05-19T00:00:00",
+      "Date type": "Reported",
+      "Notes": "2026 roster calls #14 HW; verify current tag style",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0064",
+      "Old tag": "HW #09 Y",
+      "New tag historical": "#15 Y",
+      "Date": "2024-05-19T00:00:00",
+      "Date type": "Reported",
+      "Notes": "2026 roster reverses direction; source birthing dates and text support this direction",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0011",
+      "Old tag": "HW #12 Y",
+      "New tag historical": "#22 W",
+      "Date": "2024-05-19T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Text and 2026 roster disagree on color/direction; verify",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0037",
+      "Old tag": "#8 Y",
+      "New tag historical": "#20 W",
+      "Date": "2024-05-19T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Text calls original #8 White; verify color",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0025",
+      "Old tag": "#47 Y",
+      "New tag historical": "#33 W",
+      "Date": "2024-05-19T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Tag history from birthing dates",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0166",
+      "Old tag": "#9 (color unknown)",
+      "New tag historical": "#96 Y",
+      "Date": "2026-06-18T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Do not merge with Green #9 or HW #9 without confirmation",
+      "Source": "Text messages / Birthing Dates",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0051",
+      "Old tag": "#610",
+      "New tag historical": "#101 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0066",
+      "Old tag": "#33",
+      "New tag historical": "#102 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0056",
+      "Old tag": "#801",
+      "New tag historical": "#103 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0092",
+      "Old tag": "#950",
+      "New tag historical": "#104 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0110",
+      "Old tag": "#605",
+      "New tag historical": "#105 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0059",
+      "Old tag": "#503",
+      "New tag historical": "#81 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0070",
+      "Old tag": "#201",
+      "New tag historical": "#111 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0068",
+      "Old tag": "#710",
+      "New tag historical": "#83 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0192",
+      "Old tag": "#009",
+      "New tag historical": "#84",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0090",
+      "Old tag": "#001",
+      "New tag historical": "#107 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0135",
+      "Old tag": "#008",
+      "New tag historical": "#108 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0086",
+      "Old tag": "#007",
+      "New tag historical": "#109 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0100",
+      "Old tag": "#006",
+      "New tag historical": "#110 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0053",
+      "Old tag": "#002",
+      "New tag historical": "#112 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0020",
+      "Old tag": "#005",
+      "New tag historical": "#113 Y",
+      "Date": "2022-12-13T00:00:00",
+      "Date type": "Recorded by",
+      "Notes": "Prior number in parentheses; actual change date unknown",
+      "Source": "13DEC2022 vaccinations",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0220",
+      "Old tag": "#218",
+      "New tag historical": "#218 Y",
+      "Date": "2024-02-21T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Weaning pen list; verify tag color",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0221",
+      "Old tag": "#213",
+      "New tag historical": "#213 G",
+      "Date": "2024-02-21T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Weaning pen list; verify tag color",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0222",
+      "Old tag": "#204",
+      "New tag historical": "#204 Y",
+      "Date": "2024-02-21T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Weaning pen list; verify tag color",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0223",
+      "Old tag": "#219",
+      "New tag historical": "#219 G",
+      "Date": "2024-02-21T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Weaning pen list; verify tag color",
+      "Source": "Text messages",
+      "Current tag linked": null
+    },
+    {
+      "Animal ID": "A0224",
+      "Old tag": "#201",
+      "New tag historical": "#201 Y",
+      "Date": "2024-02-21T00:00:00",
+      "Date type": "Reported",
+      "Notes": "Weaning pen list; verify tag color",
+      "Source": "Text messages",
+      "Current tag linked": null
+    }
+  ]
+}

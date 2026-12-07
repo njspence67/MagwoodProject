@@ -16,6 +16,14 @@ var seedEvents = [
 ];
 var demoEventsKey = "magwood-demo-events-v1";
 var events = loadDemoEvents();
+var importedRecords = { vaccinations: [], tag_history: [] };
+fetch("reviewed-records.json").then(function (response) {
+  if (!response.ok) throw new Error("Dataset unavailable");
+  return response.json();
+}).then(function (data) {
+  importedRecords = data;
+  if (activeView === "health") render();
+}).catch(function () {});
 
 var navLabels = {
   overview: "Overview",
@@ -196,11 +204,17 @@ function renderCalendar() {
 }
 
 function renderHealth() {
-  var healthEvents = events.filter(function (event) { return /treatment|vaccin|health/i.test(event.type + " " + event.text); });
-  return '<section class="panel"><div class="panel-header"><div><h2>Vaccination and treatment records</h2><p>Record history as entered; no schedules or care recommendations are generated.</p></div><button class="primary-button" data-action="open-event" data-type="Treatment"><span>＋</span> Record treatment</button></div>' +
-    '<div class="callout">Client review is complete, but these demo rows remain illustrative until the team stages and the client approves a specific import file. Historical treatment notes are not current protocols.</div>' +
-    '<div class="activity-list" style="margin-top:14px">' + (healthEvents.length ? activityRowsFor(healthEvents) : '<p class="empty-state">No health events recorded in this browser yet.</p>') + '</div>' +
-    '<div class="panel-header" style="margin-top:18px"><div><h2>Tagging and identity</h2><p>Keep changes dated and tied to an internal animal ID.</p></div><button class="secondary-button" data-action="open-event" data-type="Tag change">＋ Record tag change</button></div></section>';
+  var healthRows = importedRecords.vaccinations || [];
+  var tags = importedRecords.tag_history || [];
+  var healthTable = healthRows.slice(0, 80).map(function (row) {
+    return '<tr><td>' + escapeHtml(row["Treatment date"] || "Date not recorded") + '</td><td>' + escapeHtml(row["Tag at treatment"] || "Tag not recorded") + '</td><td>' + escapeHtml(row["Product / dose in source"] || "Product not recorded") + '</td><td>' + escapeHtml(row["Given?"] || "Not recorded") + '</td><td>' + escapeHtml(row.Source || "Source unavailable") + '</td></tr>';
+  }).join("");
+  var tagTable = tags.map(function (row) { return '<tr><td>' + escapeHtml(row["Old tag"] || "Not recorded") + '</td><td>' + escapeHtml(row["New tag historical"] || "Not recorded") + '</td><td>' + escapeHtml(row.Date || "Date not recorded") + '</td><td>' + escapeHtml(row.Notes || "") + '</td><td>' + escapeHtml(row.Source || "Source unavailable") + '</td></tr>'; }).join("");
+  return '<section class="panel"><div class="panel-header"><div><h2>Reviewed historical vaccination records</h2><p>' + healthRows.length + ' source rows • showing first 80 • historical only</p></div><button class="primary-button" data-action="open-event" data-type="Treatment"><span>＋</span> Record treatment</button></div>' +
+    '<div class="callout">Source values and provenance are retained. These records do not establish current treatment protocols, withdrawal guidance, or future reminders.</div>' +
+    '<div class="table-wrap"><table class="herd-table"><thead><tr><th>Date</th><th>Tag as recorded</th><th>Product / dose as recorded</th><th>Given?</th><th>Source</th></tr></thead><tbody>' + (healthTable || '<tr><td colspan="5">Loading reviewed data…</td></tr>') + '</tbody></table></div>' +
+    '<div class="panel-header" style="margin-top:18px"><div><h2>Reviewed tag history</h2><p>' + tags.length + ' source rows • preserve tags as recorded; do not infer identities</p></div><button class="secondary-button" data-action="open-event" data-type="Tag change">＋ Record tag change</button></div>' +
+    '<div class="table-wrap"><table class="herd-table"><thead><tr><th>Old tag</th><th>Historical new tag</th><th>Date</th><th>Review note</th><th>Source</th></tr></thead><tbody>' + (tagTable || '<tr><td colspan="5">No tag history loaded.</td></tr>') + '</tbody></table></div></section>';
 }
 
 function activityRowsFor(list) {
