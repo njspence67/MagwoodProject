@@ -1,7 +1,7 @@
 # Magwood Client Feedback Intake
 
 **Received:** December 2, 2026
-**Status:** Working notes from client feedback, source files, and the December 4 client meeting transcript. See [December 4 meeting brief](CLIENT_MEETING_2026-12-04.md) for a dated summary separating requests, team proposals, and open decisions.
+**Status:** Working notes from client feedback, source files, and the December 4 client meeting transcript. Additional client wants relayed December 8 are captured in [Client-requested product capabilities](CLIENT_REQUESTS_2026-12-08.md). See [December 4 meeting brief](CLIENT_MEETING_2026-12-04.md) for a dated summary separating requests, team proposals, and open decisions.
 
 ## What changed in our understanding
 

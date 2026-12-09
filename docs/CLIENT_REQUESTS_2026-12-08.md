@@ -1,0 +1,46 @@
+# Client-Requested Product Capabilities
+
+**Recorded:** December 8, 2026
+**Source:** Client wants relayed by the capstone project owner.
+**Status:** Captured as requested outcomes; details, rules, data sources, costs, and release order still need confirmation.
+
+## Product goal
+
+The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's herd records, reminders, local information, and questions into one place. They also want a demo video or presentation that walks them through the product.
+
+## Requested capabilities
+
+- Voice interaction, including speaking to the app and voice-assisted entry.
+- A mobile app distributed through an app store.
+- Local weather and local farm information.
+- Local butcher prices.
+- A dedicated AI question-and-answer tab.
+- Bull feeding guidance: what to feed and when.
+- Recording expected calf birth dates.
+- Knowing when to tag and vaccinate a calf.
+- Knowing when cows should move to another paddock.
+- Recording grass and feed length/height.
+- One place for the information, with a simple, accessible interface.
+- A demo video or presentation that explains how to use the app.
+
+## Delivery and data guardrails
+
+1. Keep the manual record workflow usable without voice. Voice input should show a draft for correction before saving and must not silently create or alter an animal record.
+2. Treat expected birth dates as estimates unless the client confirms a birth. Preserve the source and confidence/approximation state; ask which breeding-date convention to use.
+3. Tagging, vaccination, feeding, and paddock reminders need client-approved rules. Feeding and vaccination guidance must come from the client's confirmed protocol and, where appropriate, their veterinarian. Do not invent a ration, dosage, or care schedule.
+4. Show the source and last-updated time for weather, farm references, and butcher prices. Confirm which locations, providers, update frequency, and price units the client expects, and whether manual updates are acceptable if no reliable free feed exists.
+5. Grass/feed length should be an observation with a date, unit, location/paddock, and optional note/photo. Any threshold or grazing recommendation needs client-confirmed rules.
+6. Scope the AI tab after the record model and approved information sources are stable. Confirm what questions it should answer, what farm data it may use, and how it should handle questions outside its sources. Keep answers traceable and avoid unsupported animal-care advice.
+7. Confirm whether “App Store app” means Apple App Store, Google Play, or both. Evaluate an installable web app/PWA as the lower-maintenance first release; native store publication adds accounts, review, updates, and ongoing support requirements.
+8. Build the walkthrough around one practical task from start to finish. Confirm whether the client wants a recorded demo video, a live presentation, or both, plus the intended audience and length.
+
+## Suggested implementation sequence
+
+1. Make the six current workspaces feel like one product: Overview, Herd, Health, Calendar, Grazing, and Operations.
+2. Prioritize calf expected-birth tracking and client-approved tag/vaccination reminders, while clearly labeling estimates and configurable rules.
+3. Add sourced local weather and farm reference information, then evaluate butcher-price entry or feeds after data source and cost checks.
+4. Add grass/feed measurement capture and client-approved paddock reminder settings.
+5. Explore voice capture after the manual workflow is reliable; include review-before-save and a manual fallback.
+6. Define and prototype the AI Q&A tab only after deciding allowed sources, data access, and safe responses.
+7. Decide PWA versus app-store distribution after confirming devices, hosting, budget, and who maintains releases.
+8. Prepare the client walkthrough presentation/video as part of each reviewable demo increment.

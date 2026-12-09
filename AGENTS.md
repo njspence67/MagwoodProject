@@ -18,6 +18,7 @@
 - `docs/DATA_STAGING_PLAN.md` — handling and review plan for client source records.
 - `docs/CLIENT_DISCOVERY_AND_DEPLOYMENT.md` — client discovery questions, IONOS checklist, and production readiness gates.
 - `docs/CLIENT_FEEDBACK_2026-12-02.md` — dated feedback, source-workbook findings, and open client questions.
+- `docs/CLIENT_REQUESTS_2026-12-08.md` — additional client-requested capabilities, proposed implementation order, and confirmation/safety gates.
 - `docs/CLIENT_MEETING_2026-12-04.md` — transcript-derived meeting brief, separating client requests, team proposals, and unresolved decisions.
 - `prototype/reviewed-records.json` — client-reviewed historical health and tag-history rows with source references; do not treat as current medical guidance or a verified full herd roster.
 - `presentations/` — project presentation artifacts.
@@ -53,12 +54,16 @@ Backend commands are branch-specific. On `php-backend`, follow `backend/README.m
 - Preserve raw source data and provenance when staging imports. Flag duplicate/reused tags, uncertain identities, conflicting values, and approximate dates for human review. Never silently merge records or invent facts.
 - Use immutable internal animal IDs. Visible tags can change or be reused.
 - Do not encode treatment, feeding, breeding, or culling recommendations until the client confirms the underlying rules and source.
+- The client wants voice interaction, an app-store app, local weather/farm information and butcher prices, bull-feeding guidance, expected calf-birth tracking, tag/vaccination reminders, paddock-change reminders, grass/feed measurements, an AI Q&A tab, a one-stop-shop experience, and a guided demo. These are requested outcomes, not implemented or production-approved features; see `docs/CLIENT_REQUESTS_2026-12-08.md` for sequencing and acceptance questions.
+- Treat projected births as estimates, care/feed/grazing reminders as dependent on client-approved rules and suitable expert sources, and local information as requiring a verified source/update time. AI answers must be scoped to approved sources and must not invent animal-care advice. Keep manual entry available if voice is unavailable.
+- “App-store app” distribution is undecided. Consider an installable PWA first; confirm Apple/Google scope, budget, hosting fit, and who will maintain releases before promising store publication.
 - The backend's JSON file repository is demo-only. Its README requires a production database adapter/migrations and authentication before production use. CORS is not authentication. Do not expose unauthenticated endpoints or store client records in the demo store.
 - Keep credentials, `.env`, database dumps, private client records, logs, and generated dependencies out of Git and public web roots. Never repeat or commit secrets provided in chat or screenshots.
 
 ## Change and verification workflow
 
 - Read relevant code and project notes before editing; follow established patterns and keep changes focused.
+- Whenever project information changes or new client/team requirements, decisions, data findings, or status are recorded, update the relevant dated project note and keep this `AGENTS.md` aligned with stable project scope, current stack/branch state, and safety constraints. Preserve source and date when facts conflict; do not silently replace earlier evidence.
 - Keep frontend/backend field names and event types aligned during integration. Provide loading, empty, validation, and network-error states.
 - Add or update tests for logic changes. Run relevant checks when the user requests testing or verification, and report what was run.
 - Review `git diff` and `git status` before finishing. Do not discard existing changes or include unrelated artifacts.
