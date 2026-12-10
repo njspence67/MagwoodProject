@@ -12,14 +12,27 @@ Use this as the working agenda for the next herd-management meeting. The purpose
 - The operation has a primary cow-calf/stockyard-sale path and a developing feedlot/finishing path. Keep them distinct in the data model and demo.
 - Android phones and a less-used Android tablet were identified. Weak signal remains a known field condition, but offline queue and sync behavior are not yet decided.
 - The client shared a processor fee quote and grazing details. They are recorded in [Client feedback intake](CLIENT_FEEDBACK_2026-12-02.md); confirm whether the figures/rates are still current before using them in calculations.
-- The IONOS account is on a legacy plan described as roughly standard-tier hosting. Verify its actual capabilities rather than comparing only with current Starter/Plus names.
+- IONOS Starter is the confirmed plan. The account is a legacy plan described as roughly standard-tier hosting; verify its actual capabilities, renewal cost, and recovery support. Plan selection is closed, but technical compatibility remains open.
+
+## Static demo deployment status (December 9, 2026)
+
+- The prepared `deployment/ionos-demo/` bundle matches the current prototype's HTML, JavaScript, CSS, and reviewed-records JSON. It is static-only and does not connect to the Laravel API.
+- The supplied IONOS SFTP host is reachable on port 22, but the password shown in the shared screenshot was rejected for that SFTP account. Stop further password attempts to avoid locking the account. The IONOS control-panel login also requires an email verification code that is not currently available.
+- Next step: have the hosting account owner provide working SFTP access (preferably a newly reset access-specific password through a secure channel) or restore access to the verification email. Once access works, upload the contents of `deployment/ionos-demo/` into `/demo/` only, preserve the existing landing page, then verify `https://herd.thesimplehomestead.com/demo/` and its Explore demo link.
+- No access credentials are stored in the repository.
+
+## GitHub Pages demo (December 9, 2026)
+
+- The client approved public access to the reviewed vaccination and tag-history dataset used by the demo.
+- `.github/workflows/pages.yml` publishes only `prototype/` to `https://njspence67.github.io/MagwoodProject/` when the frontend branch is updated. GitHub Pages serves the static UI and reviewed records; new demo events remain in each visitor's browser storage, and the Laravel API is not connected.
+- Keep unreviewed roster records, credentials, and other private data out of public artifacts. The separate IONOS `/demo/` copy remains available as a hosting option after webspace access is restored.
 
 ## Recommended direction to propose
 
 - Continue the responsive web demo and use the `php-backend` Laravel branch as the provisional backend. It already models animals, event history, groups, paddocks, and source provenance.
 - Make the next usable slice a phone-friendly herd register, animal history, and quick vaccination/tag entry, with a sourced local weather card once source/refresh requirements are agreed. Keep breeding estimates, treatment reminders, finances, AI, and operational recommendations behind the verified core workflow.
 - Treat the client's existing database as the authority until the client identifies a replacement. Stage a small copy for review; do not overwrite or silently clean the source records.
-- Use a managed hosting/database arrangement that the team can monitor and hand over. Choose the IONOS plan only after checking the runtime, deployment, database, backup, and recovery requirements below. Avoid a VPS unless a named person is willing to patch and administer it.
+- Use the confirmed IONOS Starter account if it meets the runtime, deployment, database, backup, and recovery requirements below. Avoid a VPS unless a named person is willing to patch and administer it.
 - Define “low maintenance” as few steps for ranch users plus a named technical owner, automatic backups, a documented restore process, and a predictable update/support plan. A hosted app still needs someone responsible for accounts, updates, and recovery.
 
 ## What the PHP branch currently gives us
@@ -28,7 +41,7 @@ The separate `php-backend` branch contains a Laravel 13 / PHP 8.3+ API prototype
 
 It is not yet a deployable ranch system. The branch README says its demo file store is not a production database or backup solution, and its production binding refuses herd endpoints until replaced. There is no production SQL adapter/migrations, authentication/roles, client workbook import, or frontend integration. CORS is not authentication. Keep actual client records out of the demo store until these gaps are addressed and reviewed.
 
-The runtime is a real hosting constraint: Laravel 13 needs PHP 8.3 or later and its required extensions. IONOS documents Composer setup as requiring an SSH-enabled hosting plan. Verify the precise account and web/CLI runtimes before choosing a plan; the brand name alone does not confirm compatibility. [Laravel deployment requirements](https://laravel.com/docs/13.x/deployment) · [IONOS Composer setup](https://www.ionos.com/help/hosting/using-php-for-web-projects/installing-php-composer-in-ionos-web-hosting/)
+The runtime is a real hosting constraint: Laravel 13 needs PHP 8.3 or later and its required extensions. IONOS documents Composer setup as requiring an SSH-enabled hosting plan. Verify the precise Starter account and web/CLI runtimes before backend deployment; the confirmed plan name alone does not establish compatibility. [Laravel deployment requirements](https://laravel.com/docs/13.x/deployment) · [IONOS Composer setup](https://www.ionos.com/help/hosting/using-php-for-web-projects/installing-php-composer-in-ionos-web-hosting/)
 
 ## Meeting flow (30–45 minutes)
 
@@ -102,7 +115,7 @@ At the end of the meeting, fill in:
 | Identity/tag rule and uncertain-record handling |  |  |
 | Users and edit/correction permissions |  |  |
 | Phone types and connectivity/offline expectation |  |  |
-| Hosting budget and IONOS plan candidate |  |  |
+| IONOS Starter capability, renewal cost, and backup/restore owner |  |  |
 | Backup/restore and ongoing technical owner |  |  |
 | Success criteria for the next demo/trial |  |  |
 

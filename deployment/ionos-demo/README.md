@@ -6,6 +6,8 @@ The public landing-page source is not in this repository. Once the site owner pr
 
 This is a static prototype with illustrative records. It has no authentication, production database, or backend connection.
 
+The client approved public access to the reviewed vaccination and tag-history records. The current GitHub Pages demo is published at https://njspence67.github.io/MagwoodProject/ from `prototype/`. Keep unreviewed roster data, credentials, and other private client records out of public artifacts.
+
 New demo events save only in the visitor's browser local storage and can be removed with the **Reset demo** button. They are not shared with the ranch or other devices and are not backed up.
 
 The event form captures type-specific details for births, weights (lb/kg), treatments (product and dose as entered), tag changes, and paddock moves. These are demo activity notes; they do not update the sample animal roster or provide medical/grazing advice.

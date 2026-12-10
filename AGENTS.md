@@ -2,10 +2,11 @@
 
 ## Project
 
-`MagwoodProject` is a capstone herd-management application and demo for Magwood Farm in Coffee County, Alabama.
+`MagwoodProject` is a capstone herd-management application and demo for Magwood Triple-C & D Cattle Ranch, LLC near Elba, Coffee County, Alabama. The ranch's public site describes a family-run cow-calf operation, rotational grazing, direct-sale beef, and farm eggs; confirm current operating details before treating the public profile as implementation rules.
 
 - **Frontend (`codex/field-records-prototype`, also available on `main`):** Dependency-free, phone-first static HTML/CSS/JavaScript in `prototype/`. It has six views: Overview, Herd, Health, Calendar, Grazing, and Operations. Herd rows remain illustrative; the Health view loads the client-reviewed historical `Health` and `Tag History` records from a local JSON file. New demo events are saved in that browser's local storage and are not shared with other devices or stored in the API/database.
 - **Backend (`php-backend` branch):** Separate Laravel API prototype. It is not production-ready and must not be exposed publicly or used with client data until its production database, authentication, and deployment requirements are completed.
+- **Hosting:** IONOS Starter is the confirmed plan (legacy account, described as standard-equivalent). Verify its actual PHP/CLI runtime, MariaDB, Composer/SSH, document root, renewal cost, backups, and restore process before backend deployment. The static frontend is published through GitHub Pages from `prototype/`; the reviewed vaccination/tag history is public with client approval. IONOS `/demo/` upload remains blocked on valid webspace access; see `docs/CLIENT_DISCOVERY_AND_DEPLOYMENT.md`.
 
 ## Repository map
 
@@ -23,6 +24,7 @@
 - `prototype/reviewed-records.json` — client-reviewed historical health and tag-history rows with source references; do not treat as current medical guidance or a verified full herd roster.
 - `presentations/` — project presentation artifacts.
 - `deployment/ionos-demo/` — prepared static upload bundle for the separate `/demo/` path; this does not include the landing page.
+- `.github/workflows/pages.yml` — publishes only `prototype/` to GitHub Pages when the frontend branch changes.
 - On `php-backend`, `backend/` contains the Laravel API and `scripts/` contains backend helpers. Read `backend/README.md` before changing or deploying it.
 
 ## Branch roles and Git safety
@@ -44,7 +46,7 @@ npm start   # serves prototype/ at http://localhost:4173
 npm test    # runs node --test
 ```
 
-For static hosting, upload the contents of `deployment/ionos-demo/` into a separate web directory such as `/demo/`. Do not overwrite the existing landing page. The landing-page source is not in this repository; its Explore demo link must be updated separately to `/demo/` by someone with access to that source.
+GitHub Pages publishes the static prototype at `https://njspence67.github.io/MagwoodProject/`. It serves the current six-view frontend and reviewed historical records; it does not connect the Laravel API, and new events remain local to each browser. For IONOS hosting, upload `deployment/ionos-demo/` into a separate web directory such as `/demo/`; do not overwrite the landing page. The landing-page source is not in this repository.
 
 Backend commands are branch-specific. On `php-backend`, follow `backend/README.md` for setup, serving, testing, linting, and deployment requirements.
 
@@ -57,6 +59,7 @@ Backend commands are branch-specific. On `php-backend`, follow `backend/README.m
 - The client wants voice interaction, an app-store app, local weather/farm information and butcher prices, bull-feeding guidance, expected calf-birth tracking, tag/vaccination reminders, paddock-change reminders, grass/feed measurements, an AI Q&A tab, a one-stop-shop experience, and a guided demo. These are requested outcomes, not implemented or production-approved features; see `docs/CLIENT_REQUESTS_2026-12-08.md` for sequencing and acceptance questions.
 - Treat projected births as estimates, care/feed/grazing reminders as dependent on client-approved rules and suitable expert sources, and local information as requiring a verified source/update time. AI answers must be scoped to approved sources and must not invent animal-care advice. Keep manual entry available if voice is unavailable.
 - “App-store app” distribution is undecided. Consider an installable PWA first; confirm Apple/Google scope, budget, hosting fit, and who will maintain releases before promising store publication.
+- The client approved public publication of the reviewed vaccination and tag-history dataset in the static GitHub Pages demo on December 9, 2026. Do not include unreviewed roster data, credentials, or other private client records in public site artifacts.
 - The backend's JSON file repository is demo-only. Its README requires a production database adapter/migrations and authentication before production use. CORS is not authentication. Do not expose unauthenticated endpoints or store client records in the demo store.
 - Keep credentials, `.env`, database dumps, private client records, logs, and generated dependencies out of Git and public web roots. Never repeat or commit secrets provided in chat or screenshots.
 

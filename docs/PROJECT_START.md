@@ -2,7 +2,7 @@
 
 ## Current target
 
-The team has presented the demo and selected IONOS hosting. The account is on a legacy plan described as roughly equivalent to standard hosting; verify the actual account features rather than current plan names. A teammate has uploaded a Laravel/PHP backend prototype on the separate `php-backend` branch. Keep it as the provisional backend path, but validate its deployment requirements against the legacy account before production work. The client confirmed cellphone/Wi-Fi use with weak cellular areas and asked for a low-maintenance app that is easy to update. The static phone-first prototype remains the client-review surface while the team scopes field use and reconciles the consolidated workbook.
+The team has presented the demo and confirmed IONOS Starter hosting. The account is a legacy plan described as roughly equivalent to standard hosting; Starter is selected, while its actual runtime, deployment, backup, recovery, and renewal details still need verification. A teammate has uploaded a Laravel/PHP backend prototype on the separate `php-backend` branch. Keep it as the provisional backend path, but validate its deployment requirements against the account before production work. The client confirmed cellphone/Wi-Fi use with weak cellular areas and asked for a low-maintenance app that is easy to update. The static phone-first prototype remains the client-review surface while the team scopes field use and reconciles the consolidated workbook.
 
 This document is a working recommendation. It does not represent client approval of the unresolved rules below. See [Client database and direction discovery](CLIENT_DISCOVERY_AND_DEPLOYMENT.md) for the next meeting agenda and backend/hosting readiness checklist.
 
@@ -102,7 +102,7 @@ The client has requested a local weather view and roughly four-to-five-day outlo
 1. Review the `php-backend` branch contract and keep the frontend/backend field names aligned. Avoid production-like client data in the demo JSON store.
 2. Treat the two vaccination workbooks and tag inventory as client-reviewed scope; verify the consolidated `Health` and `Tag History` mapping against them. Identify the authoritative herd roster and record ownership separately.
 3. Stage remaining herd/birth/feed data only after preserving source sheet/row and verbatim notes; flag duplicate, missing, approximate, and conflicting entries for client review.
-4. Confirm the IONOS plan against the checklist before purchase or deployment. Record the selected database, automatic backup/restore procedure, and who owns updates.
+4. Verify the confirmed IONOS Starter account against the capability checklist before backend deployment. Record database availability, automatic backup/restore procedure, renewal cost, and who owns updates.
 5. Implement the production database adapter and migrations, then authentication and roles, before putting real client data or public write access on the internet.
 6. Wire the phone-first frontend to one complete read/write workflow and validate it with the client before importing the full herd history.
 7. Prepare an operator handoff: simple user guide, account recovery, backup/restore owner, dependency-update owner, and a named support contact.

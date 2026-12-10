@@ -10,6 +10,7 @@
 - The client asked the team to define what data is needed and how it should be provided or imported. The team should give them a short field template and a sample-import request after choosing the first workflow. Avoid requesting a complete history before agreeing on scope and review responsibilities.
 - The client proposed administrator email accounts. Confirm the account owners and recovery contact directly with the client; keep addresses and credentials out of source control and public artifacts.
 - The client supplied local context for Elba, Coffee County, Alabama, a USDA-certified processor, rotational grazing, round-bale hay, and winter grazing acreage.
+- **Public client profile reviewed December 8:** Magwood Ranch's website describes Magwood “Triple-C & D” Cattle Ranch, LLC as a family-run cow-calf operation just outside Elba on Highway 125 North. It describes rotational grazing, commercial calves weaned at nine months, direct-sale beef, and fresh farm eggs; its beef is described as primarily grass-fed with optional grain feeding. The site states a mission focused on responsible ranching, animal care, sustainable practices, and land stewardship. Use this for the client-introduction slide and design context; verify current operating facts before encoding them as app rules. [Magwood Ranch](https://magwoodranch.com/).
 - An example dashboard was supplied. It shows a dashboard-led layout with modules for herd, vaccinations, breeding, calving, pasture rotations, minerals, weather/drought, alerts, reports, and calendar. Treat it as a design reference, not an approved feature list or source of current animal counts. Do not reproduce the mock metrics or operational alerts as live facts.
 
 ## December 4 meeting transcript
@@ -108,7 +109,7 @@ Before adding calculations, ask whether these figures remain current, whether ea
 ### Ownership and support
 
 15. Who should hold the administrator accounts and recovery method? Which users need edit, read-only, or finance access?
-16. Who will own the IONOS account, domain, backups, renewals, and technical updates after the capstone? The team understands this is a legacy IONOS plan roughly equivalent to standard hosting; verify its actual features rather than relying on current plan names.
+16. Who will own the IONOS account, domain, backups, renewals, and technical updates after the capstone? The IONOS Starter plan was confirmed December 8; verify this legacy account's actual features rather than relying on current plan names.
 17. What training and support handoff would make the system comfortable for the client to keep using? What short process guide would help another person take over field records?
 18. Which official weather/drought/agriculture sources should be surfaced, and which alerts should be notifications versus dashboard cards? How often should the app refresh them?
 19. Confirm the winter-grazing acreage (15 or 20 acres for 2026) and the planting date/field; are these separate plots or a correction?
