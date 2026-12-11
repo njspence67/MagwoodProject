@@ -21,6 +21,23 @@ export function searchAnimals(animals, query = "") {
   });
 }
 
+export function describeForageMeasurement({ subject, value, unit, location }) {
+  const subjects = new Set(["Grass length", "Feed length"]);
+  const units = { in: "in", cm: "cm" };
+  const cleanSubject = String(subject || "").trim();
+  const cleanLocation = String(location || "").trim();
+  const cleanUnit = String(unit || "").trim();
+  const rawMeasurement = String(value == null ? "" : value).trim();
+  const measurement = Number(rawMeasurement);
+
+  if (!subjects.has(cleanSubject)) throw new Error("Choose a valid measurement type.");
+  if (!rawMeasurement || !Number.isFinite(measurement) || measurement < 0) throw new Error("Enter a non-negative measurement.");
+  if (!Object.prototype.hasOwnProperty.call(units, cleanUnit)) throw new Error("Choose inches or centimeters.");
+  if (!cleanLocation) throw new Error("A paddock or feed location is required.");
+
+  return cleanSubject + ": " + measurement + " " + units[cleanUnit] + " at " + cleanLocation;
+}
+
 function isValidDateInput(value) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const [year, month, day] = value.split("-").map(Number);

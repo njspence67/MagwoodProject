@@ -91,7 +91,7 @@
       </div>
       <label>Record type
         <select name="type" id="eventType">
-          <option>Birth</option><option>Weight</option><option>Treatment</option><option>Tag change</option><option>Paddock move</option><option>Note</option>
+          <option>Birth</option><option>Weight</option><option>Treatment</option><option>Tag change</option><option>Paddock move</option><option>Forage measurement</option><option>Note</option>
         </select>
       </label>
       <label>Animal or group
@@ -145,6 +145,24 @@
             <input name="to_paddock" autocomplete="off" placeholder="Enter destination">
           </label>
         </div>
+      </fieldset>
+      <fieldset id="forageFields" class="type-fields" data-event-type="Forage measurement" hidden>
+        <legend>Grass or feed length</legend>
+        <label>Measurement type
+          <select name="measurement_subject"><option>Grass length</option><option>Feed length</option></select>
+        </label>
+        <label>Paddock or feed location
+          <input name="measurement_location" autocomplete="off" placeholder="Example: Paddock 3 or north feed bunk">
+        </label>
+        <div class="form-row">
+          <label>Length
+            <input name="measurement_value" type="number" min="0" step="any" inputmode="decimal" placeholder="Enter measured length">
+          </label>
+          <label>Unit
+            <select name="measurement_unit"><option value="in">inches</option><option value="cm">centimeters</option></select>
+          </label>
+        </div>
+        <p class="form-hint">Record what you measured. This demo does not set target lengths or grazing advice.</p>
       </fieldset>
       <label>What happened?
         <textarea name="notes" rows="3" placeholder="Short note. You can add more detail later."></textarea>

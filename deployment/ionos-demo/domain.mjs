@@ -1,0 +1,77 @@
+export function toLocalDateInput(date = new Date()) {
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return date.getFullYear() + "-" + month + "-" + day;
+}
+
+export function searchAnimals(animals, query = "") {
+  const normalizedQuery = String(query).trim().toLocaleLowerCase();
+  if (!normalizedQuery) return animals.slice();
+
+  return animals.filter((animal) => {
+    const searchable = [
+      animal.tag,
+      animal.former,
+      animal.kind,
+      animal.status,
+      animal.note,
+    ].filter(Boolean).join(" ").toLocaleLowerCase();
+
+    return searchable.includes(normalizedQuery);
+  });
+}
+
+export function describeForageMeasurement({ subject, value, unit, location }) {
+  const subjects = new Set(["Grass length", "Feed length"]);
+  const units = { in: "in", cm: "cm" };
+  const cleanSubject = String(subject || "").trim();
+  const cleanLocation = String(location || "").trim();
+  const cleanUnit = String(unit || "").trim();
+  const rawMeasurement = String(value == null ? "" : value).trim();
+  const measurement = Number(rawMeasurement);
+
+  if (!subjects.has(cleanSubject)) throw new Error("Choose a valid measurement type.");
+  if (!rawMeasurement || !Number.isFinite(measurement) || measurement < 0) throw new Error("Enter a non-negative measurement.");
+  if (!Object.prototype.hasOwnProperty.call(units, cleanUnit)) throw new Error("Choose inches or centimeters.");
+  if (!cleanLocation) throw new Error("A paddock or feed location is required.");
+
+  return cleanSubject + ": " + measurement + " " + units[cleanUnit] + " at " + cleanLocation;
+}
+
+function isValidDateInput(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(year, month - 1, day);
+  return date.getFullYear() === year
+    && date.getMonth() === month - 1
+    && date.getDate() === day;
+}
+
+export function createDemoEvent({
+  type,
+  animalId,
+  animalTag,
+  date,
+  notes = "",
+  approximate = false,
+}) {
+  const cleanType = String(type || "").trim();
+  const cleanDate = String(date || "").trim();
+  const cleanTag = String(animalTag || "Herd group").trim();
+  const cleanNotes = String(notes || "").trim();
+
+  if (!cleanType) throw new Error("Event type is required.");
+  if (!isValidDateInput(cleanDate)) throw new Error("A valid event date is required.");
+
+  const fallbackNote = cleanType === "Paddock move"
+    ? "Move logged; add paddock details when confirmed."
+    : "Record added in the demo.";
+
+  return {
+    type: cleanType,
+    animalId: String(animalId || "Herd group"),
+    text: cleanTag + " — " + (cleanNotes || fallbackNote),
+    meta: cleanDate + (approximate ? " • approximate" : "") + " • local demo session",
+    time: "Just now",
+  };
+}

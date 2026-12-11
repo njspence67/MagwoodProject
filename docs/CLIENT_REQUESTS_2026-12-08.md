@@ -44,3 +44,8 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 6. Define and prototype the AI Q&A tab only after deciding allowed sources, data access, and safe responses.
 7. Decide PWA versus app-store distribution after confirming devices, hosting, budget, and who maintains releases.
 8. Prepare the client walkthrough presentation/video as part of each reviewable demo increment.
+
+## Prototype progress (December 11, 2026)
+
+- The Grazing view now supports browser-local grass/feed length observations with measurement type, date, unit, paddock/feed location, and an optional note. It displays recent observations in the same view.
+- The capture flow records observations only. It does not calculate target lengths, determine readiness, or recommend paddock moves; client-confirmed rules are still required for those features.

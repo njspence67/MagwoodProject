@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   createDemoEvent,
+  describeForageMeasurement,
   searchAnimals,
   toLocalDateInput,
 } from "../prototype/domain.mjs";
@@ -61,6 +62,24 @@ test("event creation keeps approximate dates and trims notes", () => {
 test("event creation rejects missing and impossible dates", () => {
   assert.throws(() => createDemoEvent({ type: "Birth", date: "" }), /valid event date/);
   assert.throws(() => createDemoEvent({ type: "Birth", date: "2026-02-30" }), /valid event date/);
+});
+
+test("forage measurement description preserves subject, value, unit, and location", () => {
+  assert.equal(describeForageMeasurement({
+    subject: "Grass length",
+    value: "7.5",
+    unit: "in",
+    location: "Paddock 3",
+  }), "Grass length: 7.5 in at Paddock 3");
+});
+
+test("forage measurements reject invalid values, units, subjects, and missing locations", () => {
+  const valid = { subject: "Feed length", value: "0", unit: "cm", location: "North bunk" };
+  assert.throws(() => describeForageMeasurement({ ...valid, value: "-1" }), /non-negative measurement/);
+  assert.throws(() => describeForageMeasurement({ ...valid, value: " " }), /non-negative measurement/);
+  assert.throws(() => describeForageMeasurement({ ...valid, unit: "kg" }), /inches or centimeters/);
+  assert.throws(() => describeForageMeasurement({ ...valid, subject: "Feed amount" }), /valid measurement type/);
+  assert.throws(() => describeForageMeasurement({ ...valid, location: " " }), /location is required/);
 });
 
 test("local date formatting uses the supplied local date", () => {

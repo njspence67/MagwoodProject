@@ -1,4 +1,4 @@
-import { createDemoEvent, searchAnimals, toLocalDateInput } from "./domain.mjs";
+import { createDemoEvent, describeForageMeasurement, searchAnimals, toLocalDateInput } from "./domain.mjs";
 
 var animals = [
   { id: "animal-020", tag: "#20 White", former: "#8 White", kind: "Cow", status: "Review current status", note: "Source notes say this cow was formerly #8 on the white side." },
@@ -97,7 +97,8 @@ function updateTypeFields() {
     Weight: ["weight_value"],
     Treatment: ["product"],
     "Tag change": ["new_tag"],
-    "Paddock move": ["to_paddock"]
+    "Paddock move": ["to_paddock"],
+    "Forage measurement": ["measurement_value", "measurement_location"]
   };
   document.querySelectorAll(".type-fields").forEach(function (fieldset) {
     var active = fieldset.getAttribute("data-event-type") === type;
@@ -123,6 +124,14 @@ function eventDetails(form, type) {
   if (type === "Paddock move") {
     var origin = read("from_paddock") || "not recorded";
     return "Move recorded: " + origin + " to " + read("to_paddock");
+  }
+  if (type === "Forage measurement") {
+    return describeForageMeasurement({
+      subject: read("measurement_subject"),
+      value: read("measurement_value"),
+      unit: read("measurement_unit"),
+      location: read("measurement_location")
+    });
   }
   return "";
 }
@@ -233,11 +242,14 @@ function activityRowsFor(list) {
 
 function renderGrazing() {
   var cards = [];
+  var forageEvents = events.filter(function (event) { return event.type === "Forage measurement"; });
+  var forageRows = activityRowsFor(forageEvents) || '<div class="empty-state">No grass or feed length observations yet.</div>';
   for (var i = 1; i <= 8; i++) {
     cards.push('<article class="paddock-card"><div class="paddock-card-top"><div><h3>Paddock ' + i + '</h3><p>Editable placeholder name</p></div><span class="paddock-num">' + String(i).padStart(2, "0") + '</span></div><div class="paddock-detail"><span>Group A</span><span>Move date not set</span></div><button class="outline-button" data-action="open-event" data-type="Paddock move">＋ Record move</button></article>');
   }
   return '<div class="section-heading"><div><h2>Rotational grazing</h2><p>Eight editable paddock placeholders. This screen records moves; it does not prescribe them.</p></div><button class="primary-button" data-action="open-event" data-type="Paddock move"><span>＋</span> Record move</button></div>' +
-    '<div class="paddock-grid">' + cards.join("") + '</div><div class="callout">Add the client’s paddock names, groups, and target rest/graze ranges before showing any “move due” alert.</div>';
+    '<div class="paddock-grid">' + cards.join("") + '</div><div class="callout">Add the client’s paddock names, groups, and target rest/graze ranges before showing any “move due” alert.</div>' +
+    '<section class="panel"><div class="panel-header"><div><h2>Recent grass/feed length</h2><p>Measurements are observations; no thresholds or recommendations are applied.</p></div><button class="secondary-button" data-action="open-event" data-type="Forage measurement">＋ Record length</button></div><div class="activity-list">' + forageRows + '</div></section>';
 }
 
 function renderOperations() {
