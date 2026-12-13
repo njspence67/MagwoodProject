@@ -107,6 +107,9 @@ function updateTypeFields() {
       input.required = active && (requiredByType[type] || []).includes(input.name);
     });
   });
+  if (type === "Expected birth") {
+    document.querySelector('input[name="approximate"]').checked = true;
+  }
 }
 
 function eventDetails(form, type) {
@@ -114,6 +117,10 @@ function eventDetails(form, type) {
   if (type === "Birth") {
     var calf = read("calf_description");
     return calf ? "Calf reported: " + calf : "Calf details not recorded";
+  }
+  if (type === "Expected birth") {
+    var expectedNote = read("expected_birth_note");
+    return "Expected calf birth date entered manually" + (expectedNote ? ": " + expectedNote : "");
   }
   if (type === "Weight") return "Weight recorded: " + read("weight_value") + " " + read("weight_unit");
   if (type === "Treatment") {
@@ -203,13 +210,15 @@ function renderHerd() {
 }
 
 function renderCalendar() {
-  return '<section class="panel"><div class="panel-header"><div><h2>Calendar and follow-ups</h2><p>Use this view to review projected dates separately from confirmed events.</p></div><button class="secondary-button" data-action="open-event" data-type="Birth">＋ Record birth</button></div>' +
+  var expectedBirths = events.filter(function (event) { return event.type === "Expected birth"; });
+  var expectedBirthRows = activityRowsFor(expectedBirths) || '<div class="empty-state">No expected calf dates recorded yet.</div>';
+  return '<section class="panel"><div class="panel-header"><div><h2>Calendar and follow-ups</h2><p>Use this view to review projected dates separately from confirmed events.</p></div><div class="panel-actions"><button class="secondary-button" data-action="open-event" data-type="Expected birth">＋ Record expected birth</button><button class="secondary-button" data-action="open-event" data-type="Birth">＋ Record birth</button></div></div>' +
     '<div class="callout">Provisional compatibility rule: the source sheet adds 45 days, then nine calendar months. Dates below are layout examples only. The client needs to confirm the rule before use.</div>' +
     '<div class="schedule-list" style="margin-top:14px">' +
       '<div class="schedule-row"><div class="date-box"><strong>21</strong><small>Nov</small></div><div><h3>Calving estimate</h3><p>Demo cow • projected window, not a confirmed date</p></div><span class="status-pill review">Estimate</span></div>' +
       '<div class="schedule-row"><div class="date-box"><strong>28</strong><small>Nov</small></div><div><h3>Breeding review</h3><p>Demo cow • check actual history before acting</p></div><span class="status-pill review">Review</span></div>' +
       '<div class="schedule-row"><div class="date-box"><strong>04</strong><small>Dec</small></div><div><h3>Processor booking</h3><p>Example booking • confirm processor and animal</p></div><span class="status-pill">Plan</span></div>' +
-    '</div></section>';
+    '</div><div class="panel-header" style="margin-top:18px"><div><h2>Recorded expected calf dates</h2><p>Manually entered estimates; no dates are calculated from breeding records.</p></div></div><div class="activity-list">' + expectedBirthRows + '</div></section>';
 }
 
 function renderHealth() {

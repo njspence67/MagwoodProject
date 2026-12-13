@@ -64,6 +64,21 @@ test("event creation rejects missing and impossible dates", () => {
   assert.throws(() => createDemoEvent({ type: "Birth", date: "2026-02-30" }), /valid event date/);
 });
 
+test("expected birth events retain the manually entered estimate date", () => {
+  const record = createDemoEvent({
+    type: "Expected birth",
+    animalId: "cow-20",
+    animalTag: "#20 White",
+    date: "2027-03-14",
+    notes: "Date supplied by ranch",
+    approximate: true,
+  });
+
+  assert.equal(record.type, "Expected birth");
+  assert.equal(record.text, "#20 White — Date supplied by ranch");
+  assert.equal(record.meta, "2027-03-14 • approximate • local demo session");
+});
+
 test("forage measurement description preserves subject, value, unit, and location", () => {
   assert.equal(describeForageMeasurement({
     subject: "Grass length",

@@ -49,3 +49,8 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 
 - The Grazing view now supports browser-local grass/feed length observations with measurement type, date, unit, paddock/feed location, and an optional note. It displays recent observations in the same view.
 - The capture flow records observations only. It does not calculate target lengths, determine readiness, or recommend paddock moves; client-confirmed rules are still required for those features.
+
+## Prototype progress (December 13, 2026)
+
+- Calendar now supports manually entering an expected calf date, an optional ranch-supplied note, and an approximate-date flag. Expected dates appear in the Calendar view.
+- The prototype does not infer due dates from breeding records. Confirm the client's date convention before adding any calculation or reminder rules.

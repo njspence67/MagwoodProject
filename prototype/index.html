@@ -91,7 +91,7 @@
       </div>
       <label>Record type
         <select name="type" id="eventType">
-          <option>Birth</option><option>Weight</option><option>Treatment</option><option>Tag change</option><option>Paddock move</option><option>Forage measurement</option><option>Note</option>
+          <option>Birth</option><option>Expected birth</option><option>Weight</option><option>Treatment</option><option>Tag change</option><option>Paddock move</option><option>Forage measurement</option><option>Note</option>
         </select>
       </label>
       <label>Animal or group
@@ -108,6 +108,13 @@
         <label>Calf description or tag
           <input name="calf_description" autocomplete="off" placeholder="Example: untagged brown calf">
         </label>
+      </fieldset>
+      <fieldset id="expectedBirthFields" class="type-fields" data-event-type="Expected birth" hidden>
+        <legend>Expected calf date</legend>
+        <label>Calf or dam note (optional)
+          <input name="expected_birth_note" autocomplete="off" placeholder="Enter a note supplied by the ranch">
+        </label>
+        <p class="form-hint">Enter the date supplied by the ranch. This demo does not calculate a due date.</p>
       </fieldset>
       <fieldset id="weightFields" class="type-fields" data-event-type="Weight" hidden>
         <legend>Weight</legend>

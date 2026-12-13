@@ -112,6 +112,7 @@ h1 { margin-bottom: 6px; font: 700 25px 'Manrope', sans-serif; letter-spacing: -
 .panel { padding: 16px; }
 .panel + .panel { margin-top: 14px; }
 .panel-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 13px; }
+.panel-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .panel-header h2 { margin: 0 0 4px; font: 700 13px 'Manrope', sans-serif; letter-spacing: -.2px; }
 .panel-header p { margin: 0; color: var(--muted); font-size: 9px; }
 .text-button { padding: 5px 0; border: 0; color: var(--green); background: transparent; font-size: 10px; font-weight: 700; }

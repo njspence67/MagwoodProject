@@ -10,4 +10,4 @@ The client approved public access to the reviewed vaccination and tag-history re
 
 New demo events save only in the visitor's browser local storage and can be removed with the **Reset demo** button. They are not shared with the ranch or other devices and are not backed up.
 
-The event form captures type-specific details for births, weights (lb/kg), treatments (product and dose as entered), tag changes, paddock moves, and grass/feed length observations. Length observations retain the entered unit and location, appear on the Grazing view, and are stored only in that browser. They do not calculate target lengths or provide grazing advice.
+The event form captures type-specific details for actual and expected births, weights (lb/kg), treatments (product and dose as entered), tag changes, paddock moves, and grass/feed length observations. Expected dates are entered manually and can be marked approximate; the demo does not calculate due dates. Length observations retain the entered unit and location, appear on the Grazing view, and are stored only in that browser. They do not calculate target lengths or provide grazing advice.
