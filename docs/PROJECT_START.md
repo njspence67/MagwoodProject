@@ -122,7 +122,7 @@ Use one short, connected scenario:
 
 1. Search the roster using a former tag and open the animal record.
 2. Show the current tag and former tag together, with the identity marked for review.
-3. Add a dated field note or weight record and show it in the timeline.
+3. Choose **Add note** or **Log weight**, save the dated entry, and show it under **Field records** on the same profile.
 4. Record a herd move from one placeholder paddock to another.
 5. Point out where estimated dates are labeled and where client confirmation is still needed.
 
@@ -130,7 +130,7 @@ Keep the demo data visibly labeled. The goal is to show the intended workflow, n
 
 ## Local prototype
 
-The prototype in the prototype folder is plain HTML, CSS, and JavaScript. It uses illustrative records and performs no network requests. Open prototype/index.html in a browser, or serve the prototype folder with:
+The static prototype uses an illustrative herd and loads reviewed historical records from a local JSON file. To load the JavaScript modules and history, run this command from the repository root and open [the local demo](http://localhost:4173/).
 
     python3 -m http.server 4173 --directory prototype
 

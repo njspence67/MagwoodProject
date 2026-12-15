@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   createDemoEvent,
   describeForageMeasurement,
+  eventsForAnimal,
   searchAnimals,
   toLocalDateInput,
 } from "../prototype/domain.mjs";
@@ -42,6 +43,26 @@ test("empty search returns a copy of all records", () => {
   const results = searchAnimals(animals, "  ");
   assert.deepEqual(results, animals);
   assert.notEqual(results, animals);
+});
+
+test("a former-tag search leads to records for the same ID even if the tag is reused", () => {
+  const [animal] = searchAnimals(animals, "#8 White");
+  const entry = { type: "Note", date: "2026-12-14", animalTag: animal.tag, notes: "Field check" };
+  const note = createDemoEvent({ ...entry, animalId: animal.id, approximate: true });
+  const weight = createDemoEvent({ ...entry, type: "Weight", animalId: animal.id,
+    animalTag: animal.former, notes: "Weight recorded: 520 lb" });
+  const records = [note, createDemoEvent({ ...entry, animalId: "cow-200" }),
+    createDemoEvent({ ...entry, animalId: "Herd group" }), { text: animal.tag }, weight];
+  const stored = JSON.parse(JSON.stringify(records));
+  assert.deepEqual(eventsForAnimal(stored, animal.id), [note, weight]);
+  assert.deepEqual(stored, records);
+  assert.deepEqual(eventsForAnimal(stored, animals[1].id), []);
+  assert.deepEqual(eventsForAnimal(stored, undefined), []);
+  assert.deepEqual(eventsForAnimal(stored, "Herd group"), []);
+});
+
+test("blank field notes cannot add an empty activity entry", () => {
+  assert.throws(() => createDemoEvent({ type: "Note", date: "2026-12-14", notes: "   " }), /Enter a note/);
 });
 
 test("event creation keeps approximate dates and trims notes", () => {

@@ -1,4 +1,4 @@
-import { createDemoEvent, describeForageMeasurement, searchAnimals, toLocalDateInput } from "./domain.mjs";
+import { createDemoEvent, describeForageMeasurement, eventsForAnimal, searchAnimals, toLocalDateInput } from "./domain.mjs";
 
 var animals = [
   { id: "animal-020", tag: "#20 White", former: "#8 White", kind: "Cow", status: "Review current status", note: "Source notes say this cow was formerly #8 on the white side." },
@@ -77,22 +77,28 @@ function localDate() {
   return toLocalDateInput();
 }
 
-function openEvent(type) {
+function openEvent(type, animalId) {
   var dialog = document.getElementById("eventDialog");
   document.getElementById("eventForm").reset();
+  if (animalId) document.getElementById("profileStatus").textContent = "";
   var select = document.getElementById("eventType");
   select.value = type || "Note";
-  document.getElementById("dialogTitle").textContent = (type || "Note") === "Note" ? "Add a quick record" : "Record " + (type || "an event").toLowerCase();
   document.getElementById("eventDate").value = localDate();
-  document.getElementById("eventAnimal").innerHTML = '<option value="Herd group">Herd group</option>' + animals.map(function (animal) {
-    return '<option value="' + escapeHtml(animal.id) + '">' + escapeHtml(animal.tag) + "</option>";
-  }).join("");
+  var target = document.getElementById("eventAnimal");
+  var choices = animalId ? animals.filter(function (animal) { return animal.id === animalId; }) : animals;
+  if (!choices.length) return;
+  target.replaceChildren();
+  if (!animalId) target.add(new Option("Herd group", "Herd group"));
+  choices.forEach(function (animal) { target.add(new Option(animal.tag, animal.id)); });
   updateTypeFields();
   dialog.showModal();
 }
 
 function updateTypeFields() {
   var type = document.getElementById("eventType").value;
+  document.getElementById("eventError").textContent = "";
+  document.querySelector('#eventForm textarea[name="notes"]').required = type === "Note";
+  document.getElementById("dialogTitle").textContent = type === "Note" ? "Add a quick record" : "Record " + type.toLowerCase();
   var requiredByType = {
     Weight: ["weight_value"],
     Treatment: ["product"],
@@ -103,6 +109,7 @@ function updateTypeFields() {
   document.querySelectorAll(".type-fields").forEach(function (fieldset) {
     var active = fieldset.getAttribute("data-event-type") === type;
     fieldset.hidden = !active;
+    fieldset.disabled = !active;
     fieldset.querySelectorAll("input, select").forEach(function (input) {
       input.required = active && (requiredByType[type] || []).includes(input.name);
     });
@@ -141,12 +148,6 @@ function eventDetails(form, type) {
     });
   }
   return "";
-}
-
-function closeDialog() {
-  document.getElementById("eventDialog").close();
-  var animalDialog = document.getElementById("animalDialog");
-  if (animalDialog.open) animalDialog.close();
 }
 
 function showToast(message) {
@@ -317,6 +318,15 @@ function render() {
   }
 }
 
+function animalActivity(id) {
+  var records = eventsForAnimal(events, id);
+  if (!records.length) return '<p class="profile-empty">No entries for this animal in this browser yet.</p>';
+  return '<ol class="profile-events">' + records.map(function (record) {
+    return '<li><strong>' + escapeHtml(record.type) + '</strong><small>' + escapeHtml(record.meta) +
+      '</small><p>' + escapeHtml(record.text) + '</p></li>';
+  }).join("") + '</ol>';
+}
+
 function openAnimal(id) {
   var animal = animals.find(function (item) { return item.id === id; });
   if (!animal) return;
@@ -325,6 +335,10 @@ function openAnimal(id) {
     '<p style="margin:0;color:#78847b;font-size:10px">' + escapeHtml(animal.kind) + ' • ' + escapeHtml(animal.note) + '</p>' +
     '<div class="profile-tags"><span class="tag-chip">' + escapeHtml(animal.tag) + '</span><span class="tag-chip old">' + escapeHtml(animal.former) + '</span></div>' +
     '<div class="profile-summary"><div><small>Review status</small><strong>' + escapeHtml(animal.status) + '</strong></div><div><small>Internal demo ID</small><strong>' + escapeHtml(animal.id) + '</strong></div></div>' +
+    '<section class="profile-activity"><h2>Field records</h2><p>Most recently added first, on this browser only.</p>' +
+    '<div class="profile-actions"><button class="primary-button" data-action="open-event" data-type="Note" data-id="' + escapeHtml(id) + '">Add note</button>' +
+    '<button class="secondary-button" data-action="open-event" data-type="Weight" data-id="' + escapeHtml(id) + '">Log weight</button></div>' +
+    '<p id="profileStatus" role="status"></p><div id="profileActivity">' + animalActivity(id) + '</div></section>' +
     '<div class="panel-header"><div><h2>Identity timeline</h2><p>Historical tags are retained instead of overwritten.</p></div></div>' +
     '<div class="timeline"><div class="timeline-row"><span class="timeline-date">Date unknown</span><span class="timeline-marker"></span><div class="timeline-content"><strong>Current tag note</strong><p>' + escapeHtml(animal.tag) + ' • source record needs client verification</p></div></div><div class="timeline-row"><span class="timeline-date">Earlier record</span><span class="timeline-marker"></span><div class="timeline-content"><strong>Former identifier</strong><p>' + escapeHtml(animal.former) + ' • preserved as a searchable alias</p></div></div></div>' +
     '<div class="callout">Illustrative only. Confirm animal identity, dates, and status before this data is used.</div>';
@@ -337,8 +351,8 @@ document.addEventListener("click", function (event) {
   var actionButton = event.target.closest("[data-action]");
   if (!actionButton) return;
   var action = actionButton.getAttribute("data-action");
-  if (action === "open-event") openEvent(actionButton.getAttribute("data-type"));
-  else if (action === "close-dialog") closeDialog();
+  if (action === "open-event") openEvent(actionButton.dataset.type, actionButton.dataset.id);
+  else if (action === "close-dialog") actionButton.closest("dialog").close();
   else if (action === "open-animal") openAnimal(actionButton.getAttribute("data-id"));
   else if (action === "reset-demo") {
     events = seedEvents.slice();
@@ -358,22 +372,32 @@ document.getElementById("eventForm").addEventListener("submit", function (event)
   var type = String(form.get("type"));
   var date = String(form.get("date"));
   var notes = String(form.get("notes") || "").trim();
-  var details = eventDetails(form, type);
-  if (details) notes = notes ? details + " — " + notes : details;
-  var who = animal ? animal.tag : "Herd group";
-  var record = createDemoEvent({
-    type: type,
-    animalId: animalId,
-    animalTag: who,
-    date: date,
-    notes: notes,
-    approximate: Boolean(form.get("approximate"))
-  });
+  var record;
+  try {
+    var details = eventDetails(form, type);
+    record = createDemoEvent({
+      type: type,
+      animalId: animalId,
+      animalTag: animal ? animal.tag : "Herd group",
+      date: date,
+      notes: [details, notes].filter(Boolean).join(" — "),
+      approximate: Boolean(form.get("approximate"))
+    });
+  } catch (error) {
+    document.getElementById("eventError").textContent = error.message;
+    return;
+  }
   events.unshift(record);
   var saved = saveDemoEvents();
   document.getElementById("eventDialog").close();
+  var message = saved ? "Demo record saved in this browser." : "Demo record added until this page closes.";
+  if (document.getElementById("animalDialog").open) {
+    document.getElementById("profileActivity").innerHTML = animalActivity(animalId);
+    document.getElementById("profileStatus").textContent = message;
+    return;
+  }
   render();
-  showToast(saved ? "Demo record saved in this browser." : "Demo record added until this page closes.");
+  showToast(message);
 });
 
 document.querySelector(".banner-close").addEventListener("click", function () {

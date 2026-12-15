@@ -213,8 +213,20 @@ h1 { margin-bottom: 6px; font: 700 25px 'Manrope', sans-serif; letter-spacing: -
 .dialog .checkbox-label { display: flex; align-items: center; min-height: 39px; gap: 8px; font-weight: 500; }
 .checkbox-label input { width: 15px; height: 15px; accent-color: var(--green); }
 .form-hint { margin: 0; color: #8b958d; font-size: 8px; }
+#eventError { color: var(--red); font-size: 13px; }
+#eventError:empty { display: none; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
 .animal-dialog { padding: 20px; }
+.profile-activity { margin: 18px 0; overflow-wrap: anywhere; }
+.profile-activity h2 { margin: 0; font-size: 16px; }
+.profile-activity p { margin: 4px 0; font-size: 13px; line-height: 1.45; }
+.profile-actions { display: flex; gap: 8px; margin: 12px 0; }
+.profile-actions button { flex: 1; min-height: 44px; font-size: 13px; }
+#profileStatus { color: var(--green-dark); font-weight: 600; }
+.profile-events { list-style: none; padding: 0; margin: 8px 0; }
+.profile-events li { border-top: 1px solid var(--line); padding: 10px 0; font-size: 14px; }
+.profile-events small { display: block; margin-top: 3px; color: #536558; }
+.profile-events p { white-space: pre-wrap; }
 .animal-dialog .dialog-head { margin-bottom: 14px; }
 .animal-dialog .profile-kicker { color: #8b968d; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
 .profile-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 13px 0; }

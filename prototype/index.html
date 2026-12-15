@@ -83,7 +83,7 @@
     <button class="mobile-nav-item" data-view="grazing"><span>⌁</span>Grazing</button>
   </nav>
 
-  <dialog id="eventDialog" class="dialog">
+  <dialog id="eventDialog" class="dialog" aria-labelledby="dialogTitle">
     <form id="eventForm">
       <div class="dialog-head">
         <div><p class="eyebrow">QUICK RECORD</p><h2 id="dialogTitle">Add an event</h2></div>
@@ -175,6 +175,7 @@
         <textarea name="notes" rows="3" placeholder="Short note. You can add more detail later."></textarea>
       </label>
       <p class="form-hint">Demo only: this entry is saved in this browser, not in the ranch database.</p>
+      <p id="eventError" role="alert"></p>
       <div class="dialog-actions">
         <button class="secondary-button" type="button" data-action="close-dialog">Cancel</button>
         <button class="primary-button" type="submit">Save record</button>

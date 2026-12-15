@@ -21,6 +21,12 @@ export function searchAnimals(animals, query = "") {
   });
 }
 
+// Tags can be reused. Keep the original entry order and ignore unlinked sample notes.
+export function eventsForAnimal(events, animalId) {
+  if (!animalId || animalId === "Herd group") return [];
+  return events.filter((event) => event.animalId === animalId);
+}
+
 export function describeForageMeasurement({ subject, value, unit, location }) {
   const subjects = new Set(["Grass length", "Feed length"]);
   const units = { in: "in", cm: "cm" };
@@ -61,6 +67,7 @@ export function createDemoEvent({
   const cleanNotes = String(notes || "").trim();
 
   if (!cleanType) throw new Error("Event type is required.");
+  if (cleanType === "Note" && !cleanNotes) throw new Error("Enter a note before saving.");
   if (!isValidDateInput(cleanDate)) throw new Error("A valid event date is required.");
 
   const fallbackNote = cleanType === "Paddock move"

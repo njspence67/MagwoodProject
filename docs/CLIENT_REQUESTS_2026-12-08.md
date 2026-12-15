@@ -54,3 +54,8 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 
 - Calendar now supports manually entering an expected calf date, an optional ranch-supplied note, and an approximate-date flag. Expected dates appear in the Calendar view.
 - The prototype does not infer due dates from breeding records. Confirm the client's date convention before adding any calculation or reminder rules.
+
+## Prototype progress (December 14, 2026)
+
+- In the review branch, search Herd for the sample former tag `#8 White`, open `#20 White`, and choose **Add note** or **Log weight**. Saving returns to **Field records** with the newest entry first. Closing the profile preserves the search.
+- Entries stay in the browser and follow the sample animal's internal ID. A matching tag alone cannot attach another animal's entries or reviewed Health records to a profile.
