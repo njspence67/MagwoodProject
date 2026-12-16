@@ -195,6 +195,12 @@ h1 { margin-bottom: 6px; font: 700 25px 'Manrope', sans-serif; letter-spacing: -
 .operation-card .secondary-button { margin-top: 4px; }
 .callout { margin-top: 14px; padding: 11px 12px; border-radius: 8px; background: #f7f8f4; color: #6e7b71; font-size: 9px; line-height: 1.5; }
 .empty-state { padding: 24px; text-align: center; color: var(--muted); font-size: 10px; }
+.history-notice h2 { font-size: 17px; }
+.history-notice p { margin: 12px 0; line-height: 1.5; font-size: 14px; }
+.history-notice button { min-height: 44px; font-size: 13px; }
+.history-notice .panel-actions { justify-content: flex-start; }
+.health-search { display: block; margin: 12px 0; }
+.health-search input:disabled { opacity: .6; }
 .dialog { width: min(460px, calc(100vw - 26px)); max-height: min(90vh, 760px); padding: 0; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 90px rgba(20,32,24,.25); color: var(--ink); }
 .dialog::backdrop { background: rgba(22,34,26,.43); backdrop-filter: blur(2px); }
 .dialog form { padding: 21px; }

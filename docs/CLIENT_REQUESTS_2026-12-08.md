@@ -59,3 +59,9 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 
 - In the review branch, search Herd for the sample former tag `#8 White`, open `#20 White`, and choose **Add note** or **Log weight**. Saving returns to **Field records** with the newest entry first. Closing the profile preserves the search.
 - Entries stay in the browser and follow the sample animal's internal ID. A matching tag alone cannot attach another animal's entries or reviewed Health records to a profile.
+
+## Prototype progress (December 15, 2026)
+
+- The Health review branch shows **Try again** when the history file fails to load, takes longer than 15 seconds, or lacks required columns or row sources. The timeout is a demo setting. Both manual entry buttons remain available while history is unavailable.
+- Health displays counts only after both sheets pass validation. Empty sheets have their own messages. A search with no matches leaves the source count visible.
+- A local browser walkthrough simulated a failed request and an invalid file. Retrying restored search across 336 vaccination rows and 26 tag-history rows without reloading the page. The reviewed file and public demo were unchanged.
