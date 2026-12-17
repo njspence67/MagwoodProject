@@ -13,7 +13,7 @@
 - `prototype/index.html` — UI shell, sample-data banner, quick-record and animal-record dialogs.
 - `prototype/app.js` — client-side view rendering, sample herd/event state, and dialog handlers.
 - `prototype/domain.mjs` — domain helpers for animal search, demo event creation, and local date formatting.
-- `prototype/reviewed-history.mjs` — fetches the reviewed JSON file and checks both sheets, displayed columns, and row sources before showing history.
+- `prototype/reviewed-history.mjs` — loads the reviewed JSON file, checks both sheets and row sources, and supports search, pagination and date display.
 - `prototype/styles.css` — responsive desktop and mobile layouts.
 - `test/domain.test.mjs` — Node built-in test-runner coverage for frontend domain behavior.
 - `test/reviewed-history.test.mjs` — checks reviewed data preservation, empty sheets, malformed files, timeouts, and retry.
@@ -57,6 +57,7 @@ Backend commands are branch-specific. On `php-backend`, follow `backend/README.m
 - Treat all prototype records as illustrative, not client-verified; never use them for ranch decisions.
 - Preserve raw source data and provenance when staging imports. Flag duplicate/reused tags, uncertain identities, conflicting values, and approximate dates for human review. Never silently merge records or invent facts.
 - Only show Health row counts after both sheets pass validation. Keep manual demo entry available during loading and errors. Offer a retry if the file is unavailable or invalid, and distinguish empty sheets from searches with no matches.
+- Within Health, Vaccinations and Tag history keep separate searches and page numbers until reload. Search the entire selected sheet before paging in source order. Preserve duplicate rows, date qualifiers and source references. Shorten spreadsheet midnight timestamps for display only.
 - Use immutable internal animal IDs. Visible tags can change or be reused.
 - Animal profiles support adding notes and weights. Match browser-local field records by animal ID only. Keep herd-wide entries and reviewed historical records separate from sample profiles.
 - Do not encode treatment, feeding, breeding, or culling recommendations until the client confirms the underlying rules and source.

@@ -1,5 +1,5 @@
 import { createDemoEvent, describeForageMeasurement, eventsForAnimal, searchAnimals, toLocalDateInput } from "./domain.mjs";
-import { loadReviewedHistory } from "./reviewed-history.mjs";
+import { historyDate, historyPage, loadReviewedHistory } from "./reviewed-history.mjs";
 
 var animals = [
   { id: "animal-020", tag: "#20 White", former: "#8 White", kind: "Cow", status: "Review current status", note: "Source notes say this cow was formerly #8 on the white side." },
@@ -18,6 +18,11 @@ var seedEvents = [
 var demoEventsKey = "magwood-demo-events-v1";
 var events = loadDemoEvents();
 var historyState = { status: "idle" };
+var historySheet = "vaccinations";
+var historyFilters = {
+  vaccinations: { query: "", page: 1 },
+  tag_history: { query: "", page: 1 }
+};
 
 var navLabels = {
   overview: "Overview",
@@ -225,7 +230,7 @@ async function refreshHistory() {
   if (activeView !== "health") return;
   render();
   if (retrying && document.activeElement === document.body) {
-    document.querySelector('[data-action="retry-history"], #healthSearch').focus();
+    document.querySelector('[data-action="retry-history"], .history-switch [aria-pressed="true"]').focus();
   }
 }
 
@@ -242,27 +247,83 @@ function historyNotice(status) {
     '<button class="secondary-button" data-action="open-event" data-type="Tag change">Record tag change</button></div></section>';
 }
 
+var historyViews = {
+  vaccinations: {
+    title: "Vaccinations", search: "Search vaccination history", hint: "Tag, product, date or source",
+    action: "Treatment", empty: "The reviewed file contains no vaccination records.",
+    notice: "Historical records only. These entries do not establish treatment plans, withdrawal periods or reminders.",
+    columns: [["Tag at treatment", "Tag as recorded"], ["Treatment date", "Date"],
+      ["Product / dose in source", "Product / dose"], ["Given?", "Given?"], ["Source", "Source"]]
+  },
+  tag_history: {
+    title: "Tag history", search: "Search tag history", hint: "Old tag, new tag, note or source",
+    action: "Tag change", empty: "The reviewed file contains no tag history.",
+    notice: "Tags can change or be reused. Confirm animal identity before linking records.",
+    columns: [["Old tag", "Old tag"], ["New tag historical", "New tag at the time"],
+      ["Date", "Date"], ["Date type", "Date type"], ["Notes", "Review note"], ["Source", "Source"]]
+  }
+};
+
 function renderHealth() {
   if (historyState.status !== "ready") return historyNotice(historyState.status);
-  var healthRows = historyState.records.vaccinations;
-  var tags = historyState.records.tag_history;
-  var healthTable = healthRows.map(vaccinationRow).join("");
-  var tagTable = tags.map(tagHistoryRow).join("");
-  return '<section class="panel"><div class="panel-header"><div><h2>Reviewed historical vaccination records</h2><p>' + healthRows.length + ' source rows • historical only</p></div><button class="primary-button" data-action="open-event" data-type="Treatment"><span>＋</span> Record treatment</button></div>' +
-    '<div class="callout">Source values and provenance are retained. These records do not establish current treatment protocols, withdrawal guidance, or future reminders.</div>' +
-    '<label class="search-box health-search">⌕ <input id="healthSearch" type="search" placeholder="Search tag, product, date, or source" aria-label="Search vaccination history"></label>' +
-    '<div class="table-wrap"><table class="herd-table"><thead><tr><th>Date</th><th>Tag as recorded</th><th>Product / dose as recorded</th><th>Given?</th><th>Source</th></tr></thead><tbody id="healthRows">' + (healthTable || '<tr><td colspan="5" class="empty-state">The reviewed file contains no vaccination records.</td></tr>') + '</tbody></table></div>' +
-    '<div class="panel-header" style="margin-top:18px"><div><h2>Reviewed tag history</h2><p>' + tags.length + ' source rows • preserve tags as recorded; do not infer identities</p></div><button class="secondary-button" data-action="open-event" data-type="Tag change">＋ Record tag change</button></div>' +
-    '<label class="search-box health-search">⌕ <input id="tagSearch" type="search" placeholder="Search old tag, new tag, or note" aria-label="Search tag history"></label>' +
-    '<div class="table-wrap"><table class="herd-table"><thead><tr><th>Old tag</th><th>Historical new tag</th><th>Date</th><th>Review note</th><th>Source</th></tr></thead><tbody id="tagRows">' + (tagTable || '<tr><td colspan="5" class="empty-state">The reviewed file contains no tag history.</td></tr>') + '</tbody></table></div></section>';
+  var view = historyViews[historySheet];
+  var records = historyState.records;
+  var buttons = Object.keys(historyViews).map(function (key) {
+    return '<button type="button" data-action="select-history" data-sheet="' + key +
+      '" aria-pressed="' + (key === historySheet) + '">' + historyViews[key].title +
+      ' <span>' + records[key].length + '</span></button>';
+  }).join("");
+  return '<section class="panel history-panel">' +
+    '<div class="history-switch" role="group" aria-label="Choose history">' + buttons + '</div>' +
+    '<div class="history-intro"><p>' + view.notice + '</p>' +
+    '<button class="primary-button" data-action="open-event" data-type="' + view.action +
+    '">＋ Record ' + view.action.toLowerCase() + '</button></div>' +
+    '<div class="history-search"><input id="historySearch" type="search" aria-label="' + view.search +
+    '" placeholder="' + view.hint + '" value="' + escapeHtml(historyFilters[historySheet].query) +
+    '"' + (records[historySheet].length ? '' : ' disabled') + '>' +
+    '<button data-action="clear-history-search" class="secondary-button">Clear</button></div>' +
+    '<p id="historyCount" role="status"></p><div id="historyResults"></div></section>';
 }
 
-function vaccinationRow(row) {
-  return '<tr><td>' + escapeHtml(row["Treatment date"] || "Date not recorded") + '</td><td>' + escapeHtml(row["Tag at treatment"] || "Tag not recorded") + '</td><td>' + escapeHtml(row["Product / dose in source"] || "Product not recorded") + '</td><td>' + escapeHtml(row["Given?"] || "Not recorded") + '</td><td>' + escapeHtml(row.Source || "Source unavailable") + '</td></tr>';
+function historyRow(row, columns) {
+  return '<tr>' + columns.map(function (column) {
+    var value = row[column[0]];
+    var label = column[1];
+    var display = value == null || value === "" ? "Not recorded" : value;
+    if (label === "Date") display = historyDate(display);
+    return '<td><span class="history-label" aria-hidden="true">' + label + '</span><span>' +
+      escapeHtml(display) + '</span></td>';
+  }).join("") + '</tr>';
 }
 
-function tagHistoryRow(row) {
-  return '<tr><td>' + escapeHtml(row["Old tag"] || "Not recorded") + '</td><td>' + escapeHtml(row["New tag historical"] || "Not recorded") + '</td><td>' + escapeHtml(row.Date || "Date not recorded") + '</td><td>' + escapeHtml(row.Notes || "") + '</td><td>' + escapeHtml(row.Source || "Source unavailable") + '</td></tr>';
+function updateHistoryResults() {
+  var view = historyViews[historySheet];
+  var rows = historyState.records[historySheet];
+  var filter = historyFilters[historySheet];
+  var result = historyPage(rows, filter.query, filter.page);
+  var range = result.pages > 1 ? result.first + "–" + (result.first + result.rows.length - 1) + " of " : "";
+  document.getElementById("historyCount").textContent = range + result.count +
+    (filter.query.trim() ? " matching" : "") + (result.count === 1 ? " record" : " records");
+  document.querySelector('[data-action="clear-history-search"]').disabled = !filter.query;
+  var results = document.getElementById("historyResults");
+  if (!result.count) {
+    results.innerHTML = '<p class="history-empty">' +
+      (rows.length ? 'No matches. Try a different search or clear the filter.' : view.empty) + '</p>';
+    return;
+  }
+  var headings = view.columns.map(function (column) { return '<th scope="col">' + column[1] + '</th>'; });
+  var body = result.rows.map(function (row) { return historyRow(row, view.columns); });
+  var pager = result.pages > 1 ? '<div class="history-pager">' +
+    '<button class="secondary-button" data-action="previous-history"' + (result.page === 1 ? ' disabled' : '') + '>Previous</button>' +
+    '<span>Page ' + result.page + ' of ' + result.pages + '</span>' +
+    '<button class="secondary-button" data-action="next-history"' + (result.page === result.pages ? ' disabled' : '') + '>Next</button></div>' : '';
+  results.innerHTML = pager + '<table class="history-table" aria-label="Reviewed ' + view.title.toLowerCase() + '">' +
+    '<thead><tr>' + headings.join("") + '</tr></thead><tbody>' + body.join("") + '</tbody></table>' + pager;
+}
+
+function changeHistoryQuery(query) {
+  historyFilters[historySheet] = { query: query, page: 1 };
+  updateHistoryResults();
 }
 
 function activityRowsFor(list) {
@@ -319,18 +380,9 @@ function render() {
     subtitle.textContent = "Capture vaccinations, treatments, and tag changes as recorded.";
     content.innerHTML = renderHealth();
     if (historyState.status !== "ready") return;
-    var importedRecords = historyState.records;
-    document.getElementById("healthSearch").disabled = !importedRecords.vaccinations.length;
-    document.getElementById("tagSearch").disabled = !importedRecords.tag_history.length;
-    document.getElementById("healthSearch").addEventListener("input", function (event) {
-      var query = event.currentTarget.value.toLowerCase();
-      var matches = importedRecords.vaccinations.filter(function (row) { return JSON.stringify(row).toLowerCase().includes(query); });
-      document.getElementById("healthRows").innerHTML = matches.map(vaccinationRow).join("") || '<tr><td colspan="5" class="empty-state">No matching health records.</td></tr>';
-    });
-    document.getElementById("tagSearch").addEventListener("input", function (event) {
-      var query = event.currentTarget.value.toLowerCase();
-      var matches = importedRecords.tag_history.filter(function (row) { return JSON.stringify(row).toLowerCase().includes(query); });
-      document.getElementById("tagRows").innerHTML = matches.map(tagHistoryRow).join("") || '<tr><td colspan="5" class="empty-state">No matching tag history.</td></tr>';
+    updateHistoryResults();
+    document.getElementById("historySearch").addEventListener("input", function (event) {
+      changeHistoryQuery(event.currentTarget.value);
     });
   } else if (activeView === "grazing") {
     title.textContent = "Grazing";
@@ -378,7 +430,23 @@ document.addEventListener("click", function (event) {
   var action = actionButton.getAttribute("data-action");
   if (action === "open-event") openEvent(actionButton.dataset.type, actionButton.dataset.id);
   else if (action === "retry-history") refreshHistory();
-  else if (action === "close-dialog") actionButton.closest("dialog").close();
+  else if (action === "select-history") {
+    historySheet = actionButton.dataset.sheet;
+    render();
+    document.querySelector('.history-switch [aria-pressed="true"]').focus();
+  } else if (action === "clear-history-search") {
+    var search = document.getElementById("historySearch");
+    search.value = "";
+    changeHistoryQuery("");
+    search.focus();
+  } else if (action === "previous-history" || action === "next-history") {
+    historyFilters[historySheet].page += action === "next-history" ? 1 : -1;
+    updateHistoryResults();
+    var pager = document.querySelector(".history-pager");
+    var target = pager.querySelector('[data-action="' + action + '"]:enabled') || pager.querySelector("button:enabled");
+    target.focus({ preventScroll: true });
+    document.getElementById("historyCount").scrollIntoView({ block: "nearest" });
+  } else if (action === "close-dialog") actionButton.closest("dialog").close();
   else if (action === "open-animal") openAnimal(actionButton.getAttribute("data-id"));
   else if (action === "reset-demo") {
     events = seedEvents.slice();

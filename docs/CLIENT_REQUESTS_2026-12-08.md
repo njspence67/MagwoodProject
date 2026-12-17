@@ -65,3 +65,9 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 - The Health review branch shows **Try again** when the history file fails to load, takes longer than 15 seconds, or lacks required columns or row sources. The timeout is a demo setting. Both manual entry buttons remain available while history is unavailable.
 - Health displays counts only after both sheets pass validation. Empty sheets have their own messages. A search with no matches leaves the source count visible.
 - A local browser walkthrough simulated a failed request and an invalid file. Retrying restored search across 336 vaccination rows and 26 tag-history rows without reloading the page. The reviewed file and public demo were unchanged.
+
+## Prototype progress (December 16, 2026)
+
+- The review branch adds **Vaccinations** and **Tag history** at the top of Health. Each list remembers its search and page until reload. **Clear** resets the active search. These are prototype design choices for the phone workflow discussed on December 4.
+- Search checks values across the selected sheet before showing 10 rows per page in source order. Phones show labeled fields, including the source and any tag date qualifier. Spreadsheet dates ending in `T00:00:00` show the calendar day without changing the reviewed file.
+- To review locally, search Vaccinations for `2022`, choose **Next**, switch to Tag history and search for `HW #10`. Return to Vaccinations and check that page two and the search are still visible. The tag search shows historical values only and does not assign a current identity.
