@@ -71,3 +71,10 @@ The client wants an easy, accessible “ONE STOP SHOP” that brings the farm's 
 - The review branch adds **Vaccinations** and **Tag history** at the top of Health. Each list remembers its search and page until reload. **Clear** resets the active search. These are prototype design choices for the phone workflow discussed on December 4.
 - Search checks values across the selected sheet before showing 10 rows per page in source order. Phones show labeled fields, including the source and any tag date qualifier. Spreadsheet dates ending in `T00:00:00` show the calendar day without changing the reviewed file.
 - To review locally, search Vaccinations for `2022`, choose **Next**, switch to Tag history and search for `HW #10`. Return to Vaccinations and check that page two and the search are still visible. The tag search shows historical values only and does not assign a current identity.
+
+## Overview review (December 17–18, 2026)
+
+- The December 4 meeting left dashboard metrics unverified. The review branch replaces the fixed totals with six sample profiles, the number of demo entries in this browser, and separate counts for the 336 vaccination rows and 26 tag-history rows in the reviewed file. The sample profiles include a historical example. Active herd size remains unknown.
+- Select either history count to open its list in Health. A failed download shows **Unavailable** until a successful retry. A validated empty sheet shows zero.
+- Overview shows the four most recently added entries and an **Older entries** section for the rest. The latest grazing entry and manually entered calf estimate replace placeholder progress bars and calendar dates on Overview. Entry order is independent of the date on each record.
+- Local walkthrough with sample data confirmed that five entries survived reload and that **Reset demo** cleared only those entries. The reviewed file stayed unchanged.

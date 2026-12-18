@@ -4,6 +4,7 @@ import {
   createDemoEvent,
   describeForageMeasurement,
   eventsForAnimal,
+  overviewRecords,
   searchAnimals,
   toLocalDateInput,
 } from "../prototype/domain.mjs";
@@ -63,6 +64,48 @@ test("a former-tag search leads to records for the same ID even if the tag is re
 
 test("blank field notes cannot add an empty activity entry", () => {
   assert.throws(() => createDemoEvent({ type: "Note", date: "2026-12-14", notes: "   " }), /Enter a note/);
+});
+
+test("overview counts source rows separately from sample profiles and local entries", () => {
+  const seed = { type: "Herd update", text: "Sample" };
+  const group = createDemoEvent({ type: "Note", date: "2026-12-17", notes: "Group note" });
+  const older = { ...group, animalId: animals[0].id, time: "Just now" };
+  const history = { status: "ready", records: {
+    vaccinations: [{ Source: "A" }, { Source: "A" }], tag_history: [{ Source: "B" }]
+  } };
+  const summary = overviewRecords(animals, [group, older, seed], history);
+  assert.equal(summary.profiles, animals.length);
+  assert.deepEqual(summary.entries, [group, older]);
+  assert.equal(summary.vaccinationRows, 2);
+  assert.equal(summary.tagRows, 1);
+  assert.deepEqual(overviewRecords(animals, [seed], history).entries, []);
+});
+
+test("unavailable history is distinct from two validated empty sheets", () => {
+  for (const status of ["idle", "loading", "invalid", "unavailable"]) {
+    const summary = overviewRecords([], [], { status });
+    assert.equal(summary.vaccinationRows, null);
+    assert.equal(summary.tagRows, null);
+  }
+  const empty = overviewRecords([], [], { status: "ready", records: { vaccinations: [], tag_history: [] } });
+  assert.equal(empty.vaccinationRows, 0);
+  assert.equal(empty.tagRows, 0);
+  assert.equal(empty.lastGrazing, undefined);
+  assert.equal(empty.lastEstimate, undefined);
+});
+
+test("overview respects entry order, keeps birth estimates separate and preserves approximate dates", () => {
+  const measurement = createDemoEvent({ type: "Forage measurement", date: "2026-12-01" });
+  const move = createDemoEvent({ type: "Paddock move", date: "2026-12-15" });
+  const estimate = createDemoEvent({ type: "Expected birth", date: "2026-12-14", approximate: true });
+  const birth = createDemoEvent({ type: "Birth", date: "2026-12-17" });
+  const entries = [birth, measurement, estimate, move];
+  const summary = overviewRecords([], entries, { status: "loading" });
+  assert.deepEqual(summary.entries, [birth, measurement, estimate, move]);
+  assert.equal(summary.lastGrazing, measurement);
+  assert.equal(summary.lastEstimate, estimate);
+  assert.match(summary.lastEstimate.meta, /approximate/);
+  assert.equal(overviewRecords([], [move], { status: "loading" }).lastGrazing, move);
 });
 
 test("event creation keeps approximate dates and trims notes", () => {

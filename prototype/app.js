@@ -1,4 +1,4 @@
-import { createDemoEvent, describeForageMeasurement, eventsForAnimal, searchAnimals, toLocalDateInput } from "./domain.mjs";
+import { createDemoEvent, describeForageMeasurement, eventsForAnimal, overviewRecords, searchAnimals, toLocalDateInput } from "./domain.mjs";
 import { historyDate, historyPage, loadReviewedHistory } from "./reviewed-history.mjs";
 
 var animals = [
@@ -135,8 +135,8 @@ function eventDetails(form, type) {
   }
   if (type === "Tag change") return "New tag recorded: " + read("new_tag") + ". Sample animal data was not changed.";
   if (type === "Paddock move") {
-    var origin = read("from_paddock") || "not recorded";
-    return "Move recorded: " + origin + " to " + read("to_paddock");
+    var origin = read("from_paddock");
+    return (origin ? "From " + origin + " to " : "To ") + read("to_paddock");
   }
   if (type === "Forage measurement") {
     return describeForageMeasurement({
@@ -167,39 +167,75 @@ function animalRow(animal) {
     "</tr>";
 }
 
-function activityRows() {
-  return events.slice(0, 4).map(function (event) {
-    return '<div class="activity-row"><span class="activity-icon">↗</span><div><p class="activity-text"><strong>' + escapeHtml(event.type) + ":</strong> " + escapeHtml(event.text) + '</p><p class="activity-meta">' + escapeHtml(event.meta) + '</p></div><span class="activity-time">' + escapeHtml(event.time) + "</span></div>";
-  }).join("");
+function historyCountLabel(count) {
+  if (count !== null) return String(count);
+  return ["idle", "loading"].includes(historyState.status) ? "Loading…" : "Unavailable";
+}
+
+function updateHistoryCounts() {
+  // Leave any expanded activity and keyboard focus alone when the download finishes.
+  var summary = overviewRecords(animals, events, historyState);
+  document.getElementById("vaccinationCount").textContent = historyCountLabel(summary.vaccinationRows);
+  document.getElementById("tagCount").textContent = historyCountLabel(summary.tagRows);
+}
+
+function historyCard(sheet, title, id, count) {
+  return '<button class="stat-card" data-action="open-history" data-sheet="' + sheet + '">' +
+    '<span class="stat-top">' + title + '<span aria-hidden="true">›</span></span>' +
+    '<span class="stat-value" role="status" id="' + id + '">' + historyCountLabel(count) + '</span>' +
+    '<span class="stat-note">Reviewed source rows</span></button>';
+}
+
+function recentActivity(entries) {
+  if (!entries.length) {
+    return '<p class="overview-empty">No entries in this browser yet. Add a sample note to try the workflow.</p>' +
+      '<button class="secondary-button" data-action="open-event" data-type="Note">Add a note</button>';
+  }
+  var recent = '<div class="activity-list">' + activityRowsFor(entries.slice(0, 4)) + '</div>';
+  if (entries.length > 4) {
+    recent += '<details class="older-entries"><summary>Older entries (' + (entries.length - 4) + ')</summary>' +
+      '<div class="activity-list">' + activityRowsFor(entries.slice(4)) + '</div></details>';
+  }
+  return recent;
+}
+
+function overviewSnapshot(title, view, record, emptyText, eventType, actionLabel) {
+  return '<section class="panel"><div class="panel-header"><h2>' + title + '</h2>' +
+    '<button class="text-button" data-view="' + view + '">' + navLabels[view] + ' ›</button></div>' +
+    (record ? activityRowsFor([record]) : '<p class="overview-empty">' + emptyText + '</p>') +
+    '<button class="secondary-button" data-action="open-event" data-type="' + eventType + '">' + actionLabel + '</button></section>';
+}
+
+function sampleReviewRow(animal) {
+  return '<div class="task-card"><span class="task-mark" aria-hidden="true">?</span>' +
+    '<div><p class="task-title">' + escapeHtml(animal.tag) + '</p><p class="task-meta">' +
+    escapeHtml(animal.former) + ' • ' + escapeHtml(animal.status) + '</p></div>' +
+    '<button class="text-button" data-action="open-animal" data-id="' + escapeHtml(animal.id) +
+    '" aria-label="Review ' + escapeHtml(animal.tag) + '">Review ›</button></div>';
 }
 
 function renderOverview() {
+  var summary = overviewRecords(animals, events, historyState);
+  var examples = animals.filter(function (animal) {
+    return animal.id === "animal-020" || animal.id === "animal-calf-01";
+  });
   return '<div class="stats-grid">' +
-    '<article class="stat-card"><div class="stat-top"><span>Animals in sample</span><span class="stat-icon">♧</span></div><div class="stat-value">58</div><span class="stat-note">Illustrative count only</span></article>' +
-    '<article class="stat-card"><div class="stat-top"><span>Needs review</span><span class="stat-icon" style="background:#f8f0df;color:#b98135">!</span></div><div class="stat-value">6</div><span class="stat-note">Unconfirmed sample records</span></article>' +
-    '<article class="stat-card"><div class="stat-top"><span>Paddocks</span><span class="stat-icon">⌁</span></div><div class="stat-value">8</div><span class="stat-note">Placeholder names</span></article>' +
-    '<article class="stat-card"><div class="stat-top"><span>Events this month</span><span class="stat-icon">▦</span></div><div class="stat-value">12</div><span class="stat-note">Sample timeline</span></article>' +
-    '</div>' +
-    '<div class="dashboard-grid"><div>' +
-      '<section class="panel"><div class="panel-header"><div><h2>Needs a look</h2><p>Review prompts from the sample records</p></div><button class="text-button" data-view="herd">Open herd&nbsp; ›</button></div>' +
-        '<div class="task-list">' +
-          '<div class="task-card"><span class="task-mark">↺</span><div><p class="task-title">Confirm animal identity</p><p class="task-meta">#20 White has a former-tag note for #8 White</p></div><span class="status-pill review">Review</span></div>' +
-          '<div class="task-card"><span class="task-mark red">?</span><div><p class="task-title">Unassigned calf</p><p class="task-meta">Temporary description; mother not confirmed</p></div><span class="status-pill review">Identify</span></div>' +
-          '<div class="task-card"><span class="task-mark green">⌁</span><div><p class="task-title">Paddock move log</p><p class="task-meta">Record the next move when it happens</p></div><button class="text-button" data-action="open-event" data-type="Paddock move">Record&nbsp; ›</button></div>' +
-        '</div></section>' +
-      '<section class="panel"><div class="panel-header"><div><h2>Recent activity</h2><p>Events and notes, newest first</p></div><button class="text-button" data-view="calendar">View timeline&nbsp; ›</button></div><div class="activity-list">' + activityRows() + '</div></section>' +
+    '<button class="stat-card" data-view="herd"><span class="stat-top">Herd profiles<span aria-hidden="true">›</span></span>' +
+      '<span class="stat-value">' + summary.profiles + '</span><span class="stat-note">Sample profiles only</span></button>' +
+    '<article class="stat-card"><span class="stat-top">Demo entries</span><span class="stat-value">' + summary.entries.length +
+      '</span><span class="stat-note">In this browser</span></article>' +
+    historyCard("vaccinations", "Vaccinations", "vaccinationCount", summary.vaccinationRows) +
+    historyCard("tag_history", "Tag history", "tagCount", summary.tagRows) +
+    '</div><div class="dashboard-grid"><div>' +
+      '<section class="panel"><div class="panel-header"><div><h2>Recent activity</h2><p>Your demo entries, most recently added first</p></div></div>' +
+        recentActivity(summary.entries) + '</section>' +
+      '<section class="panel"><div class="panel-header"><h2>Sample profiles to review</h2><button class="text-button" data-view="herd">Open herd ›</button></div>' +
+        '<div class="task-list">' + examples.map(sampleReviewRow).join("") + '</div></section>' +
     '</div><div>' +
-      '<section class="panel"><div class="panel-header"><div><h2>Grazing snapshot</h2><p>Sample movement log • not a recommendation</p></div><button class="text-button" data-view="grazing">All paddocks&nbsp; ›</button></div>' +
-        '<div class="paddock-list">' +
-          '<div class="paddock-row"><span class="paddock-num">01</span><div><p class="paddock-name">Paddock 1</p><p class="paddock-meta">Group A • move date not confirmed</p></div><span class="mini-track"><span style="width:35%"></span></span></div>' +
-          '<div class="paddock-row"><span class="paddock-num">02</span><div><p class="paddock-name">Paddock 2</p><p class="paddock-meta">Group A • placeholder</p></div><span class="mini-track"><span style="width:62%"></span></span></div>' +
-          '<div class="paddock-row"><span class="paddock-num">03</span><div><p class="paddock-name">Paddock 3</p><p class="paddock-meta">Rest days not configured</p></div><span class="mini-track"><span style="width:18%"></span></span></div>' +
-        '</div><div class="callout">Record actual moves first. Grazing alerts need client-approved timing and forage targets.</div></section>' +
-      '<section class="panel"><div class="panel-header"><div><h2>Next on the calendar</h2><p>Sample dates for layout review</p></div><button class="text-button" data-view="calendar">Open calendar&nbsp; ›</button></div>' +
-        '<div class="schedule-list">' +
-          '<div class="schedule-row"><div class="date-box"><strong>21</strong><small>Nov</small></div><div><h3>Projected calving window</h3><p>Demo record • confirm rule first</p></div><span class="status-pill review">Estimate</span></div>' +
-          '<div class="schedule-row"><div class="date-box"><strong>04</strong><small>Dec</small></div><div><h3>Butcher booking</h3><p>Sample appointment • not client data</p></div><span class="status-pill">Plan</span></div>' +
-        '</div></section>' +
+      overviewSnapshot("Last grazing entry", "grazing", summary.lastGrazing,
+        "No paddock moves or measurements entered here yet.", "Paddock move", "Record move") +
+      overviewSnapshot("Last calf estimate", "calendar", summary.lastEstimate,
+        "No expected calf dates entered here yet.", "Expected birth", "Record expected birth") +
     '</div></div>';
 }
 
@@ -211,7 +247,7 @@ function renderHerd() {
 
 function renderCalendar() {
   var expectedBirths = events.filter(function (event) { return event.type === "Expected birth"; });
-  var expectedBirthRows = activityRowsFor(expectedBirths) || '<div class="empty-state">No expected calf dates recorded yet.</div>';
+  var expectedBirthRows = activityRowsFor(expectedBirths.slice(0, 8)) || '<div class="empty-state">No expected calf dates recorded yet.</div>';
   return '<section class="panel"><div class="panel-header"><div><h2>Calendar and follow-ups</h2><p>Use this view to review projected dates separately from confirmed events.</p></div><div class="panel-actions"><button class="secondary-button" data-action="open-event" data-type="Expected birth">＋ Record expected birth</button><button class="secondary-button" data-action="open-event" data-type="Birth">＋ Record birth</button></div></div>' +
     '<div class="callout">Provisional compatibility rule: the source sheet adds 45 days, then nine calendar months. Dates below are layout examples only. The client needs to confirm the rule before use.</div>' +
     '<div class="schedule-list" style="margin-top:14px">' +
@@ -227,6 +263,7 @@ async function refreshHistory() {
   historyState = { status: "loading" };
   if (activeView === "health") render();
   historyState = await loadReviewedHistory();
+  if (activeView === "overview") updateHistoryCounts();
   if (activeView !== "health") return;
   render();
   if (retrying && document.activeElement === document.body) {
@@ -327,15 +364,15 @@ function changeHistoryQuery(query) {
 }
 
 function activityRowsFor(list) {
-  return list.slice(0, 8).map(function (event) {
-    return '<div class="activity-row"><span class="activity-icon">✚</span><div><p class="activity-text"><strong>' + escapeHtml(event.type) + ':</strong> ' + escapeHtml(event.text) + '</p><p class="activity-meta">' + escapeHtml(event.meta) + '</p></div><span class="activity-time">' + escapeHtml(event.time) + '</span></div>';
+  return list.map(function (event) {
+    return '<div class="activity-row"><span class="activity-icon" aria-hidden="true">✚</span><div><p class="activity-text"><strong>' + escapeHtml(event.type) + ':</strong> ' + escapeHtml(event.text) + '</p><p class="activity-meta">' + escapeHtml(event.meta) + '</p></div></div>';
   }).join("");
 }
 
 function renderGrazing() {
   var cards = [];
   var forageEvents = events.filter(function (event) { return event.type === "Forage measurement"; });
-  var forageRows = activityRowsFor(forageEvents) || '<div class="empty-state">No grass or feed length observations yet.</div>';
+  var forageRows = activityRowsFor(forageEvents.slice(0, 8)) || '<div class="empty-state">No grass or feed length observations yet.</div>';
   for (var i = 1; i <= 8; i++) {
     cards.push('<article class="paddock-card"><div class="paddock-card-top"><div><h3>Paddock ' + i + '</h3><p>Editable placeholder name</p></div><span class="paddock-num">' + String(i).padStart(2, "0") + '</span></div><div class="paddock-detail"><span>Group A</span><span>Move date not set</span></div><button class="outline-button" data-action="open-event" data-type="Paddock move">＋ Record move</button></article>');
   }
@@ -358,9 +395,13 @@ function render() {
   var title = document.getElementById("pageTitle");
   var subtitle = document.getElementById("pageSubtitle");
   document.getElementById("crumb").textContent = navLabels[activeView];
+  document.getElementById("pageEyebrow").textContent = new Date().toLocaleDateString("en-US", {
+    weekday: "long", month: "long", day: "numeric", year: "numeric"
+  }).toUpperCase();
+  document.getElementById("sampleCount").textContent = animals.length + " samples";
   if (activeView === "overview") {
-    title.textContent = "Good morning";
-    subtitle.textContent = "A clear view of the herd, today’s records, and what needs a look.";
+    title.textContent = "Farm overview";
+    subtitle.textContent = "Explore sample profiles, reviewed history and your demo entries.";
     content.innerHTML = renderOverview();
   } else if (activeView === "herd") {
     title.textContent = "Herd";
@@ -429,6 +470,10 @@ document.addEventListener("click", function (event) {
   if (!actionButton) return;
   var action = actionButton.getAttribute("data-action");
   if (action === "open-event") openEvent(actionButton.dataset.type, actionButton.dataset.id);
+  else if (action === "open-history") {
+    historySheet = actionButton.dataset.sheet;
+    setView("health");
+  }
   else if (action === "retry-history") refreshHistory();
   else if (action === "select-history") {
     historySheet = actionButton.dataset.sheet;
@@ -488,6 +533,7 @@ document.getElementById("eventForm").addEventListener("submit", function (event)
   if (document.getElementById("animalDialog").open) {
     document.getElementById("profileActivity").innerHTML = animalActivity(animalId);
     document.getElementById("profileStatus").textContent = message;
+    if (activeView === "overview") render();
     return;
   }
   render();

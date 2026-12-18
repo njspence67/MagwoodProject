@@ -23,7 +23,7 @@
       <p class="nav-label">WORKSPACE</p>
       <nav class="nav-list">
         <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Overview</button>
-        <button class="nav-item" data-view="herd"><span class="nav-icon">♧</span>Herd <span class="nav-count">58</span></button>
+        <button class="nav-item" data-view="herd"><span class="nav-icon">♧</span>Herd <span class="nav-count" id="sampleCount"></span></button>
         <button class="nav-item" data-view="health"><span class="nav-icon">✚</span>Health</button>
         <button class="nav-item" data-view="calendar"><span class="nav-icon">▦</span>Calendar</button>
         <button class="nav-item" data-view="grazing"><span class="nav-icon">⌁</span>Grazing</button>
@@ -55,7 +55,7 @@
 
       <div class="demo-banner">
         <span class="banner-icon">i</span>
-        <span><strong>Prototype with sample records.</strong> Not verified client data. New demo records save only in this browser.</span>
+        <span><strong>Demo only.</strong> Herd profiles are samples. Health shows reviewed history. New entries stay in this browser.</span>
         <button type="button" class="reset-demo" data-action="reset-demo">Reset demo</button>
         <button type="button" class="banner-close" aria-label="Dismiss notice">×</button>
       </div>
@@ -63,9 +63,9 @@
       <section class="page-wrap">
         <div class="page-heading">
           <div>
-            <p class="eyebrow" id="pageEyebrow">MONDAY, NOVEMBER 16</p>
-            <h1 id="pageTitle">Good morning</h1>
-            <p class="page-subtitle" id="pageSubtitle">A clear view of the herd, today’s records, and what needs a look.</p>
+            <p class="eyebrow" id="pageEyebrow"></p>
+            <h1 id="pageTitle">Farm overview</h1>
+            <p class="page-subtitle" id="pageSubtitle"></p>
           </div>
           <button class="primary-button" data-action="open-event" data-type="Note"><span>＋</span> Quick record</button>
         </div>

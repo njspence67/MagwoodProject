@@ -27,6 +27,21 @@ export function eventsForAnimal(events, animalId) {
   return events.filter((event) => event.animalId === animalId);
 }
 
+export function overviewRecords(animals, events, history) {
+  // Every form entry, including older v1 entries, has an animal ID or "Herd group".
+  // The three built-in examples have neither. Keep entry order even for backdated notes.
+  const entries = events.filter(event => typeof event.animalId === "string" && event.animalId.trim());
+  const reviewed = history.status === "ready" ? history.records : null;
+  return {
+    profiles: animals.length,
+    entries,
+    vaccinationRows: reviewed ? reviewed.vaccinations.length : null,
+    tagRows: reviewed ? reviewed.tag_history.length : null,
+    lastGrazing: entries.find(event => ["Forage measurement", "Paddock move"].includes(event.type)),
+    lastEstimate: entries.find(event => event.type === "Expected birth")
+  };
+}
+
 export function describeForageMeasurement({ subject, value, unit, location }) {
   const subjects = new Set(["Grass length", "Feed length"]);
   const units = { in: "in", cm: "cm" };
@@ -79,6 +94,6 @@ export function createDemoEvent({
     animalId: String(animalId || "Herd group"),
     text: cleanTag + " — " + (cleanNotes || fallbackNote),
     meta: cleanDate + (approximate ? " • approximate" : "") + " • local demo session",
-    time: "Just now",
+    time: "Demo",
   };
 }
